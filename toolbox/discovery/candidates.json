@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-28T08:20:40+08:00",
+  "scanned_at": "2026-11-29T06:39:55+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,19 +77,21 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "andryroby-github-io",
-      "name": "AndryRoby/AndryRoby.github.io",
+      "slug_hint": "smtpchecker",
+      "name": "ckgiri/smtpchecker",
       "tags": [
-        "arling",
-        "browser-tools",
         "developer-tools",
-        "slovakia",
-        "static-site"
+        "dkim",
+        "dmarc",
+        "email",
+        "smtp",
+        "smtp-test",
+        "spf"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/AndryRoby/AndryRoby.github.io",
-      "source_url": "https://github.com/AndryRoby/AndryRoby.github.io",
-      "description": "arling.sk: small browser tools for online shops, accountants and developers. Nothing you paste leaves your browser."
+      "reason": "recent repo: https://github.com/ckgiri/smtpchecker",
+      "source_url": "https://github.com/ckgiri/smtpchecker",
+      "description": "SMTP Checker: test any SMTP server online. SSL/TLS, login and a test email step by step, plus MX, SPF, DKIM and DMARC tools."
     },
     {
       "slug_hint": "brasil-ferramentas",
@@ -108,6 +110,112 @@
       "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
       "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
+    },
+    {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+    },
+    {
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
+      "tags": [
+        "developer-tools",
+        "json",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
+        "online-tools",
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
+    },
+    {
+      "slug_hint": "convertlinx",
+      "name": "ashfaqazad/convertlinx",
+      "tags": [
+        "developer-tools",
+        "file-converter",
+        "free-tools",
+        "image-converter",
+        "image-tools",
+        "nextjs",
+        "online-tools",
+        "pdf-tools",
+        "qr-code-generator",
+        "reactjs",
+        "tailwindcss",
+        "utility-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
+      "source_url": "https://github.com/ashfaqazad/convertlinx",
+      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
+    },
+    {
+      "slug_hint": "ha-good-tools",
+      "name": "redchupa/ha_good_tools",
+      "tags": [
+        "developer-tools",
+        "haos",
+        "hassio-addons",
+        "home-assistant",
+        "home-assistant-addon",
+        "home-assistant-apps",
+        "homeassistant",
+        "ingress",
+        "utilities"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/redchupa/ha_good_tools",
+      "source_url": "https://github.com/redchupa/ha_good_tools",
+      "description": "Home Assistant App: Modernized All-in-One Online Utility & Developer Tools (Ingress Ready)"
+    },
+    {
+      "slug_hint": "tools360pro",
+      "name": "MuhammadShoaib67/tools360pro",
+      "tags": [
+        "calculators",
+        "converters",
+        "developer-tools",
+        "free-tools",
+        "image-tools",
+        "javascript",
+        "online-tools",
+        "pdf-tools",
+        "text-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
+      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
+      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
     },
     {
       "slug_hint": "protoolsly-free-online-tools",
@@ -147,66 +255,6 @@
       "description": "A categorized collection of open-source online tools by Wang Ruofeng."
     },
     {
-      "slug_hint": "convertlinx",
-      "name": "ashfaqazad/convertlinx",
-      "tags": [
-        "developer-tools",
-        "file-converter",
-        "free-tools",
-        "image-converter",
-        "image-tools",
-        "nextjs",
-        "online-tools",
-        "pdf-tools",
-        "qr-code-generator",
-        "reactjs",
-        "tailwindcss",
-        "utility-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
-      "source_url": "https://github.com/ashfaqazad/convertlinx",
-      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
-    },
-    {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
-      "tags": [
-        "base64",
-        "cron",
-        "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
-      "tags": [
-        "calculators",
-        "converters",
-        "developer-tools",
-        "free-tools",
-        "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
       "slug_hint": "tools",
       "name": "xsrazy/tools",
       "tags": [
@@ -220,51 +268,7 @@
       "reason": "recent repo: https://github.com/xsrazy/tools",
       "source_url": "https://github.com/xsrazy/tools",
       "description": "1,100+ free online tools: calculators, converters, developer utilities and downloaders. No sign-up, everything runs in your browser."
-    },
-    {
-      "slug_hint": "launch-audit-reports",
-      "name": "zColdWater/launch-audit-reports",
-      "tags": [
-        "benchmarks",
-        "developer-tools",
-        "dmarc",
-        "email-deliverability",
-        "llms-txt",
-        "saas",
-        "seo",
-        "spf"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/zColdWater/launch-audit-reports",
-      "source_url": "https://github.com/zColdWater/launch-audit-reports",
-      "description": "2026 SaaS Launch Readiness Benchmarks (228 live SPF/DMARC & llms.txt/AI-search reports) + 10 fix guides + OmniForge v5.0 online web tools"
-    },
-    {
-      "slug_hint": "zynocode-labs-free-tools",
-      "name": "zynocode/zynocode-labs-free-tools",
-      "tags": [
-        "api",
-        "cli",
-        "developer-tools",
-        "free-tools",
-        "image-compressor",
-        "mcp",
-        "nextjs",
-        "nodejs",
-        "online-tools",
-        "pdf-tools",
-        "privacy-first",
-        "productivity",
-        "sdk",
-        "seo-tools",
-        "typescript",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/zynocode/zynocode-labs-free-tools",
-      "source_url": "https://github.com/zynocode/zynocode-labs-free-tools",
-      "description": "Zynocode Labs free online tools — PDF, image, SEO, writing, developer and finance tools that run in your browser, plus the @zynocode/sdk and zynocode CLI"
     }
   ],
-  "report": "reports/tool-scan-20261128.md"
+  "report": "reports/tool-scan-20261129.md"
 }
