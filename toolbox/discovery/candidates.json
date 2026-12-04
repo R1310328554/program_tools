@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-04T02:36:12+08:00",
+  "scanned_at": "2026-12-05T07:38:01+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,58 +77,6 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "naab-tools",
-      "name": "NaaBTech/naab-tools",
-      "tags": [
-        "aes-256",
-        "agpl-3",
-        "chmod",
-        "client-side",
-        "cron",
-        "cryptography",
-        "developer-tools",
-        "devtools",
-        "json",
-        "jwt",
-        "naabtech",
-        "nettools",
-        "privacy-first",
-        "pwa",
-        "regex",
-        "sectools",
-        "security-tools",
-        "vanilla-javascript",
-        "zero-dependencies"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
-      "source_url": "https://github.com/NaaBTech/naab-tools",
-      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
-    },
-    {
-      "slug_hint": "convertlinx",
-      "name": "ashfaqazad/convertlinx",
-      "tags": [
-        "developer-tools",
-        "file-converter",
-        "free-tools",
-        "image-converter",
-        "image-tools",
-        "nextjs",
-        "online-tools",
-        "pdf-tools",
-        "qr-code-generator",
-        "reactjs",
-        "tailwindcss",
-        "utility-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
-      "source_url": "https://github.com/ashfaqazad/convertlinx",
-      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
-    },
-    {
       "slug_hint": "dev-tools",
       "name": "yqh-core/dev-tools",
       "tags": [
@@ -165,6 +113,54 @@
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
+      "slug_hint": "omnitoolsnet",
+      "name": "OmniToolsnet/omnitoolsnet",
+      "tags": [
+        "android-app",
+        "calculators",
+        "developer-tools",
+        "finance-calculator",
+        "free-tools-online",
+        "google-play",
+        "image-compressor",
+        "omnitools",
+        "pdf-converter-toolkit",
+        "pdf-tools",
+        "privacy-first",
+        "seo-tools",
+        "text-tools",
+        "utility-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/OmniToolsnet/omnitoolsnet",
+      "source_url": "https://github.com/OmniToolsnet/omnitoolsnet",
+      "description": "OmniTools.net – 368+ free, privacy-first online calculators, PDF tools, image/video converters, and developer utilities."
+    },
+    {
+      "slug_hint": "convertlinx",
+      "name": "ashfaqazad/convertlinx",
+      "tags": [
+        "developer-tools",
+        "file-converter",
+        "free-tools",
+        "image-converter",
+        "image-tools",
+        "nextjs",
+        "online-tools",
+        "pdf-tools",
+        "qr-code-generator",
+        "reactjs",
+        "tailwindcss",
+        "utility-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
+      "source_url": "https://github.com/ashfaqazad/convertlinx",
+      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
+    },
+    {
       "slug_hint": "online-json-formatter",
       "name": "mariabk003-MS/online-json-formatter",
       "tags": [
@@ -192,6 +188,92 @@
       "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     },
     {
+      "slug_hint": "naab-tools",
+      "name": "NaaBTech/naab-tools",
+      "tags": [
+        "aes-256",
+        "agpl-3",
+        "chmod",
+        "client-side",
+        "cron",
+        "cryptography",
+        "developer-tools",
+        "devtools",
+        "json",
+        "jwt",
+        "naab-tech",
+        "naabtech",
+        "nettools",
+        "privacy-first",
+        "pwa",
+        "regex",
+        "sectools",
+        "security-tools",
+        "vanilla-javascript",
+        "zero-dependencies"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
+      "source_url": "https://github.com/NaaBTech/naab-tools",
+      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
+    },
+    {
+      "slug_hint": "tools360pro",
+      "name": "MuhammadShoaib67/tools360pro",
+      "tags": [
+        "calculators",
+        "converters",
+        "developer-tools",
+        "free-tools",
+        "image-tools",
+        "javascript",
+        "online-tools",
+        "pdf-tools",
+        "text-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
+      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
+      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
+    },
+    {
+      "slug_hint": "it-tools",
+      "name": "CorentinTh/it-tools",
+      "tags": [
+        "converter",
+        "developer-productivity",
+        "developer-tools",
+        "frontend",
+        "javascript",
+        "productivity",
+        "tool",
+        "tools",
+        "typescript",
+        "vuejs",
+        "website"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
+      "source_url": "https://github.com/CorentinTh/it-tools",
+      "description": "Collection of handy online tools for developers, with great UX. "
+    },
+    {
+      "slug_hint": "free-online-tools",
+      "name": "toolpeko/free-online-tools",
+      "tags": [
+        "developer-tools",
+        "free-tools",
+        "image-converter",
+        "online-tools",
+        "pdf-tools",
+        "productivity"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/toolpeko/free-online-tools",
+      "source_url": "https://github.com/toolpeko/free-online-tools",
+      "description": "300+ free online tools that run in your browser: PDF, image, video, audio, SEO, text and developer tools. No sign-up, no uploads, always free."
+    },
+    {
       "slug_hint": "toolzen",
       "name": "Jaydip212/toolzen",
       "tags": [
@@ -214,97 +296,7 @@
       "reason": "recent repo: https://github.com/Jaydip212/toolzen",
       "source_url": "https://github.com/Jaydip212/toolzen",
       "description": "TOOLZEN — Every Tool. One Place. A free, privacy-first online tools platform. React + Vite + TypeScript, with SEO/AEO/GEO built in."
-    },
-    {
-      "slug_hint": "toolfrnd",
-      "name": "Asadilyas1/toolfrnd",
-      "tags": [
-        "browser-tools",
-        "calculators",
-        "developer-tools",
-        "free-tools-for-small-business",
-        "free-tools-online",
-        "jamstack",
-        "no-signup",
-        "online-tools",
-        "open-source-tools",
-        "privacy-first",
-        "seo-tools",
-        "static-site",
-        "unit-converter",
-        "vanilla-javascript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Asadilyas1/toolfrnd",
-      "source_url": "https://github.com/Asadilyas1/toolfrnd",
-      "description": "35+ free browser-based online tools. No signup, no tracking, no uploads. Calculators, converters, developer utilities. Vanilla HTML/JS. MIT licensed."
-    },
-    {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
-      "tags": [
-        "calculators",
-        "converters",
-        "developer-tools",
-        "free-tools",
-        "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
-      "slug_hint": "exponentiallydigital",
-      "name": "ExponentiallyDigital/ExponentiallyDigital",
-      "tags": [
-        "agile",
-        "android",
-        "consulting",
-        "data-analysis",
-        "delivery",
-        "developer-tools",
-        "devops",
-        "financial-services",
-        "go",
-        "golang",
-        "infrstructure",
-        "jira",
-        "leadership",
-        "lua",
-        "powershell",
-        "powershell-script",
-        "release-management",
-        "scrum",
-        "world-of-warcraft-addon"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
-      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
-      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
-    },
-    {
-      "slug_hint": "launch-audit-reports",
-      "name": "zColdWater/launch-audit-reports",
-      "tags": [
-        "benchmarks",
-        "developer-tools",
-        "dmarc",
-        "email-deliverability",
-        "llms-txt",
-        "saas",
-        "seo",
-        "spf"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/zColdWater/launch-audit-reports",
-      "source_url": "https://github.com/zColdWater/launch-audit-reports",
-      "description": "2026 SaaS Launch Readiness Benchmarks (228 live SPF/DMARC & llms.txt/AI-search reports) + 10 fix guides + OmniForge v5.0 online web tools"
     }
   ],
-  "report": "reports/tool-scan-20261204.md"
+  "report": "reports/tool-scan-20261205.md"
 }
