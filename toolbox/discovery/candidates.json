@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-05T07:38:01+08:00",
+  "scanned_at": "2026-12-06T06:54:53+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,22 +77,22 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
+      "slug_hint": "launch-audit-reports",
+      "name": "zColdWater/launch-audit-reports",
       "tags": [
-        "base64",
-        "cron",
+        "benchmarks",
         "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
+        "dmarc",
+        "email-deliverability",
+        "llms-txt",
+        "saas",
+        "seo",
+        "spf"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+      "reason": "recent repo: https://github.com/zColdWater/launch-audit-reports",
+      "source_url": "https://github.com/zColdWater/launch-audit-reports",
+      "description": "2026 SaaS Launch Readiness Benchmarks (228 live SPF/DMARC & llms.txt/AI-search reports) + 10 fix guides + OmniForge v5.0 online web tools"
     },
     {
       "slug_hint": "brasil-ferramentas",
@@ -111,6 +111,91 @@
       "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
       "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
+    },
+    {
+      "slug_hint": "it-tools",
+      "name": "CorentinTh/it-tools",
+      "tags": [
+        "converter",
+        "developer-productivity",
+        "developer-tools",
+        "frontend",
+        "javascript",
+        "productivity",
+        "tool",
+        "tools",
+        "typescript",
+        "vuejs",
+        "website"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
+      "source_url": "https://github.com/CorentinTh/it-tools",
+      "description": "Collection of handy online tools for developers, with great UX. "
+    },
+    {
+      "slug_hint": "tools360pro",
+      "name": "MuhammadShoaib67/tools360pro",
+      "tags": [
+        "calculators",
+        "converters",
+        "developer-tools",
+        "free-tools",
+        "image-tools",
+        "javascript",
+        "online-tools",
+        "pdf-tools",
+        "text-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
+      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
+      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
+    },
+    {
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
+      "tags": [
+        "developer-tools",
+        "json",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
+        "online-tools",
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
+    },
+    {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
     },
     {
       "slug_hint": "omnitoolsnet",
@@ -161,33 +246,6 @@
       "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
     },
     {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
-      "tags": [
-        "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
-    },
-    {
       "slug_hint": "naab-tools",
       "name": "NaaBTech/naab-tools",
       "tags": [
@@ -218,46 +276,6 @@
       "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
     },
     {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
-      "tags": [
-        "calculators",
-        "converters",
-        "developer-tools",
-        "free-tools",
-        "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
-      "slug_hint": "it-tools",
-      "name": "CorentinTh/it-tools",
-      "tags": [
-        "converter",
-        "developer-productivity",
-        "developer-tools",
-        "frontend",
-        "javascript",
-        "productivity",
-        "tool",
-        "tools",
-        "typescript",
-        "vuejs",
-        "website"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
-      "source_url": "https://github.com/CorentinTh/it-tools",
-      "description": "Collection of handy online tools for developers, with great UX. "
-    },
-    {
       "slug_hint": "free-online-tools",
       "name": "toolpeko/free-online-tools",
       "tags": [
@@ -272,31 +290,7 @@
       "reason": "recent repo: https://github.com/toolpeko/free-online-tools",
       "source_url": "https://github.com/toolpeko/free-online-tools",
       "description": "300+ free online tools that run in your browser: PDF, image, video, audio, SEO, text and developer tools. No sign-up, no uploads, always free."
-    },
-    {
-      "slug_hint": "toolzen",
-      "name": "Jaydip212/toolzen",
-      "tags": [
-        "aeo",
-        "developer-tools",
-        "free-tools",
-        "geo",
-        "json-ld",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "seo",
-        "tailwindcss",
-        "typescript",
-        "utilities",
-        "vite",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Jaydip212/toolzen",
-      "source_url": "https://github.com/Jaydip212/toolzen",
-      "description": "TOOLZEN — Every Tool. One Place. A free, privacy-first online tools platform. React + Vite + TypeScript, with SEO/AEO/GEO built in."
     }
   ],
-  "report": "reports/tool-scan-20261205.md"
+  "report": "reports/tool-scan-20261206.md"
 }
