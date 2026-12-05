@@ -1,296 +1,455 @@
 {
-  "scanned_at": "2026-12-06T06:54:53+08:00",
+  "scanned_at": "2026-12-06T06:59:36+08:00",
   "installed_count": 95,
-  "gaps": [
-    {
-      "slug_hint": "color-palette",
-      "name": "Color Palette",
-      "tags": [
-        "color"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    },
-    {
-      "slug_hint": "credit-card-luhn",
-      "name": "Luhn Check",
-      "tags": [
-        "luhn"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    },
-    {
-      "slug_hint": "iban",
-      "name": "IBAN Validator",
-      "tags": [
-        "iban"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    },
-    {
-      "slug_hint": "mermaid-preview",
-      "name": "Mermaid Preview",
-      "tags": [
-        "mermaid"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    },
-    {
-      "slug_hint": "openid-jwt",
-      "name": "OpenID Claims",
-      "tags": [
-        "oidc"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    },
-    {
-      "slug_hint": "plantuml",
-      "name": "PlantUML",
-      "tags": [
-        "uml"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    },
-    {
-      "slug_hint": "websocket-test",
-      "name": "WebSocket Tester",
-      "tags": [
-        "websocket"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    },
-    {
-      "slug_hint": "whois",
-      "name": "Whois",
-      "tags": [
-        "whois"
-      ],
-      "priority": "low",
-      "reason": "listed in community_catalog but missing from registry"
-    }
-  ],
+  "gaps": [],
   "github_pulse": [
     {
-      "slug_hint": "launch-audit-reports",
-      "name": "zColdWater/launch-audit-reports",
-      "tags": [
-        "benchmarks",
+      "full_name": "affaan-m/ECC",
+      "html_url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 317098,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
         "developer-tools",
-        "dmarc",
-        "email-deliverability",
-        "llms-txt",
-        "saas",
-        "seo",
-        "spf"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/zColdWater/launch-audit-reports",
-      "source_url": "https://github.com/zColdWater/launch-audit-reports",
-      "description": "2026 SaaS Launch Readiness Benchmarks (228 live SPF/DMARC & llms.txt/AI-search reports) + 10 fix guides + OmniForge v5.0 online web tools"
-    },
-    {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
-        "react",
-        "typescript",
-        "utilities",
-        "vite"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
-      "slug_hint": "it-tools",
-      "name": "CorentinTh/it-tools",
-      "tags": [
-        "converter",
-        "developer-productivity",
-        "developer-tools",
-        "frontend",
-        "javascript",
-        "productivity",
-        "tool",
-        "tools",
-        "typescript",
-        "vuejs",
-        "website"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
-      "source_url": "https://github.com/CorentinTh/it-tools",
-      "description": "Collection of handy online tools for developers, with great UX. "
-    },
-    {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
-      "tags": [
-        "calculators",
-        "converters",
-        "developer-tools",
-        "free-tools",
-        "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
-      "tags": [
-        "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
-    },
-    {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
-      "tags": [
-        "base64",
-        "cron",
-        "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
-      "slug_hint": "omnitoolsnet",
-      "name": "OmniToolsnet/omnitoolsnet",
-      "tags": [
-        "android-app",
-        "calculators",
-        "developer-tools",
-        "finance-calculator",
-        "free-tools-online",
-        "google-play",
-        "image-compressor",
-        "omnitools",
-        "pdf-converter-toolkit",
-        "pdf-tools",
-        "privacy-first",
-        "seo-tools",
-        "text-tools",
-        "utility-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/OmniToolsnet/omnitoolsnet",
-      "source_url": "https://github.com/OmniToolsnet/omnitoolsnet",
-      "description": "OmniTools.net – 368+ free, privacy-first online calculators, PDF tools, image/video converters, and developer utilities."
-    },
-    {
-      "slug_hint": "convertlinx",
-      "name": "ashfaqazad/convertlinx",
-      "tags": [
-        "developer-tools",
-        "file-converter",
-        "free-tools",
-        "image-converter",
-        "image-tools",
-        "nextjs",
-        "online-tools",
-        "pdf-tools",
-        "qr-code-generator",
-        "reactjs",
-        "tailwindcss",
-        "utility-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
-      "source_url": "https://github.com/ashfaqazad/convertlinx",
-      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
-    },
-    {
-      "slug_hint": "naab-tools",
-      "name": "NaaBTech/naab-tools",
-      "tags": [
-        "aes-256",
-        "agpl-3",
-        "chmod",
-        "client-side",
-        "cron",
-        "cryptography",
-        "developer-tools",
-        "devtools",
-        "json",
-        "jwt",
-        "naab-tech",
-        "naabtech",
-        "nettools",
-        "privacy-first",
-        "pwa",
-        "regex",
-        "sectools",
-        "security-tools",
-        "vanilla-javascript",
-        "zero-dependencies"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
-      "source_url": "https://github.com/NaaBTech/naab-tools",
-      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
-    },
-    {
-      "slug_hint": "free-online-tools",
-      "name": "toolpeko/free-online-tools",
-      "tags": [
-        "developer-tools",
-        "free-tools",
-        "image-converter",
-        "online-tools",
-        "pdf-tools",
+        "llm",
+        "mcp",
         "productivity"
       ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/toolpeko/free-online-tools",
-      "source_url": "https://github.com/toolpeko/free-online-tools",
-      "description": "300+ free online tools that run in your browser: PDF, image, video, audio, SEO, text and developer tools. No sign-up, no uploads, always free."
+      "language": "JavaScript",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "html_url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 205389,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "language": "JavaScript",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "Graphify-Labs/graphify",
+      "html_url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 157419,
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "gemini",
+        "graphify",
+        "graphrag",
+        "knowledge-graph",
+        "leiden",
+        "llm",
+        "mcp",
+        "openclaw",
+        "rag",
+        "skills",
+        "tree-sitter"
+      ],
+      "language": "Python",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "html_url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 103674,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "language": "JavaScript",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "puppeteer/puppeteer",
+      "html_url": "https://github.com/puppeteer/puppeteer",
+      "description": "JavaScript API for Chrome and Firefox",
+      "stars": 95946,
+      "topics": [
+        "automation",
+        "chrome",
+        "chromium",
+        "developer-tools",
+        "firefox",
+        "headless-chrome",
+        "node-module",
+        "testing",
+        "web"
+      ],
+      "language": "TypeScript",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "OpenHands/OpenHands",
+      "html_url": "https://github.com/OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "stars": 94956,
+      "topics": [
+        "agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "claude-ai",
+        "cli",
+        "developer-tools",
+        "gpt",
+        "llm",
+        "openai"
+      ],
+      "language": "TypeScript",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "stars": 94788,
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "language": "JavaScript",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "rtk-ai/rtk",
+      "html_url": "https://github.com/rtk-ai/rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "stars": 88884,
+      "topics": [
+        "agentic-coding",
+        "ai-coding",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "command-line-tool",
+        "cost-reduction",
+        "developer-tools",
+        "llm",
+        "open-source",
+        "productivity",
+        "rust",
+        "token-optimization"
+      ],
+      "language": "Rust",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "ComposioHQ/awesome-claude-skills",
+      "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "stars": 81058,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "automation",
+        "claude",
+        "claude-code",
+        "codex",
+        "composio",
+        "cursor",
+        "developer-tools",
+        "gemini-cli",
+        "mcp",
+        "openai-codex",
+        "rube",
+        "saas",
+        "skill",
+        "workflow-automation"
+      ],
+      "language": "Python",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "hoppscotch/hoppscotch",
+      "html_url": "https://github.com/hoppscotch/hoppscotch",
+      "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+      "stars": 81050,
+      "topics": [
+        "api",
+        "api-client",
+        "api-rest",
+        "api-testing",
+        "developer-tools",
+        "graphql",
+        "http",
+        "http-client",
+        "pwa",
+        "rest",
+        "rest-api",
+        "spa",
+        "testing",
+        "testing-tools",
+        "tools",
+        "vue",
+        "vuejs",
+        "websocket"
+      ],
+      "language": "TypeScript",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "daytonaio/daytona",
+      "html_url": "https://github.com/daytonaio/daytona",
+      "description": "Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code",
+      "stars": 71192,
+      "topics": [
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "ai-runtime",
+        "ai-sandboxes",
+        "code-execution",
+        "code-interpreter",
+        "developer-tools"
+      ],
+      "language": null,
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "localstack/localstack",
+      "html_url": "https://github.com/localstack/localstack",
+      "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline",
+      "stars": 65096,
+      "topics": [
+        "aws",
+        "cloud",
+        "continuous-integration",
+        "developer-tools",
+        "localstack",
+        "python",
+        "testing"
+      ],
+      "language": "Python",
+      "region": "intl",
+      "query": "topic:developer-tools stars:>30"
+    },
+    {
+      "full_name": "lelinhtinh/de4js",
+      "html_url": "https://github.com/lelinhtinh/de4js",
+      "description": "JavaScript Deobfuscator and Unpacker",
+      "stars": 1580,
+      "topics": [
+        "decode",
+        "deobfuscate",
+        "deobfuscation",
+        "deobfuscator",
+        "javascript",
+        "javascript-deobfuscator",
+        "offline-app",
+        "online-tools",
+        "unpacker"
+      ],
+      "language": "JavaScript",
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
+    },
+    {
+      "full_name": "bestxtools/awesome-toolbox-chinese",
+      "html_url": "https://github.com/bestxtools/awesome-toolbox-chinese",
+      "description": "🧰 优秀工具箱集合 - 收集，推荐好用、优秀的工具箱。工具箱大全。| https://awesome-toolbox-chinese.bestxtools.com/ | https://😎🧰.bestxtools.com/",
+      "stars": 1189,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "awesome-toolbox",
+        "awesome-tools",
+        "bestxtools",
+        "online-tools",
+        "online-tools-websites",
+        "toolbox",
+        "toolboxes",
+        "tools"
+      ],
+      "language": "Shell",
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
+    },
+    {
+      "full_name": "rivertwilight/toolkits",
+      "html_url": "https://github.com/rivertwilight/toolkits",
+      "description": "All-in-one digital toolbox designed for daily Paper-Cuts with efficiency and simplicity.",
+      "stars": 365,
+      "topics": [
+        "create-react-app",
+        "material-design",
+        "nextjs",
+        "online-tools",
+        "react",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
+    },
+    {
+      "full_name": "bestxtools/weekly-cn",
+      "html_url": "https://github.com/bestxtools/weekly-cn",
+      "description": "发现并分享有趣，有创意，免费、好用的工具，每周四发布。",
+      "stars": 298,
+      "topics": [
+        "awesome-tools",
+        "best-tools",
+        "bestxtools",
+        "bestxtools-weekly",
+        "free-tools",
+        "newsletter",
+        "online-tools",
+        "tools",
+        "weekly"
+      ],
+      "language": null,
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
+    },
+    {
+      "full_name": "chicogong/html-tools",
+      "html_url": "https://github.com/chicogong/html-tools",
+      "description": "🛠️ 1088+ 纯前端在线工具集 | 单文件·零构建·可离线·隐私优先 | Pure HTML Tools - Single file, Zero build, Offline-ready, Privacy-first",
+      "stars": 176,
+      "topics": [
+        "ai-tools",
+        "developer-tools",
+        "free-tools",
+        "frontend-tools",
+        "html",
+        "html-tools",
+        "mcp",
+        "no-build",
+        "no-tracking",
+        "offline-first",
+        "online-tools",
+        "privacy-first",
+        "productivity-tools",
+        "pwa",
+        "seo-tools",
+        "single-file",
+        "tools",
+        "vanilla-js",
+        "web-tools",
+        "web-utilities"
+      ],
+      "language": "HTML",
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
+    },
+    {
+      "full_name": "luin/bazinga",
+      "html_url": "https://github.com/luin/bazinga",
+      "description": "💥 The best all-in-one toolbox. Bazinga!",
+      "stars": 113,
+      "topics": [
+        "converter",
+        "formatter",
+        "online-tools",
+        "raycast",
+        "toolbox",
+        "tools",
+        "webapp"
+      ],
+      "language": "TypeScript",
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
+    },
+    {
+      "full_name": "AkbarAsghari/IToolKit",
+      "html_url": "https://github.com/AkbarAsghari/IToolKit",
+      "description": "free online tools for developers with offline usable (PWA)",
+      "stars": 61,
+      "topics": [
+        "dev",
+        "devtools",
+        "devtoys",
+        "itoolkit",
+        "kit",
+        "online-tools",
+        "pwa",
+        "tools",
+        "wasm"
+      ],
+      "language": "JavaScript",
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
+    },
+    {
+      "full_name": "AxelUser/carry-fit",
+      "html_url": "https://github.com/AxelUser/carry-fit",
+      "description": "Online Carry-on Luggage Compliance Checker",
+      "stars": 58,
+      "topics": [
+        "calculator",
+        "online-tools",
+        "responsive-design",
+        "svelte5",
+        "sveltekit",
+        "tailwindcss",
+        "webapp"
+      ],
+      "language": "TypeScript",
+      "region": "intl",
+      "query": "topic:online-tools stars:>20"
     }
   ],
-  "report": "reports/tool-scan-20261206.md"
+  "report": "reports/weekly-global-scan-20261206.md",
+  "scan_type": "weekly_global"
 }
