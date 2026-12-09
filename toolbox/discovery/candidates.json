@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-08T13:31:23+08:00",
+  "scanned_at": "2026-12-09T10:16:10+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,45 +77,6 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "it-tools",
-      "name": "CorentinTh/it-tools",
-      "tags": [
-        "converter",
-        "developer-productivity",
-        "developer-tools",
-        "frontend",
-        "javascript",
-        "productivity",
-        "tool",
-        "tools",
-        "typescript",
-        "vuejs",
-        "website"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
-      "source_url": "https://github.com/CorentinTh/it-tools",
-      "description": "Collection of handy online tools for developers, with great UX. "
-    },
-    {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
-        "react",
-        "typescript",
-        "utilities",
-        "vite"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
       "slug_hint": "dev-tools",
       "name": "yqh-core/dev-tools",
       "tags": [
@@ -134,94 +95,22 @@
       "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
     },
     {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
+      "slug_hint": "brasil-ferramentas",
+      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
       "tags": [
-        "calculators",
-        "converters",
+        "css-generators",
+        "data-validation",
         "developer-tools",
-        "free-tools",
-        "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
-      "slug_hint": "convertlinx",
-      "name": "ashfaqazad/convertlinx",
-      "tags": [
-        "developer-tools",
-        "file-converter",
-        "free-tools",
-        "image-converter",
-        "image-tools",
-        "nextjs",
-        "online-tools",
-        "pdf-tools",
-        "qr-code-generator",
-        "reactjs",
-        "tailwindcss",
-        "utility-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
-      "source_url": "https://github.com/ashfaqazad/convertlinx",
-      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
-    },
-    {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
-      "tags": [
-        "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
         "privacy-first",
         "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
-    },
-    {
-      "slug_hint": "labs64-github-io",
-      "name": "Labs64/labs64.github.io",
-      "tags": [
-        "base64-decoding",
-        "base64-encoding",
-        "developer",
-        "developer-tools",
-        "json-formatter",
-        "license-validation",
-        "netlicensing",
-        "tools",
-        "toolset",
+        "typescript",
         "utilities",
-        "utility"
+        "vite"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/Labs64/labs64.github.io",
-      "source_url": "https://github.com/Labs64/labs64.github.io",
-      "description": "Labs64 Developers Tools - Useful Online Tools for Developers such as Convertors, Formatters, Viewers, Minifiers, Validators und many others: XML, JSON, JavaScript, Java, C#, Python, SQL"
+      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
       "slug_hint": "naab-tools",
@@ -254,55 +143,148 @@
       "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
     },
     {
-      "slug_hint": "launch-audit-reports",
-      "name": "zColdWater/launch-audit-reports",
+      "slug_hint": "tools360pro",
+      "name": "MuhammadShoaib67/tools360pro",
       "tags": [
-        "ai-search",
-        "benchmarks",
-        "csp",
-        "cursor",
+        "calculators",
+        "converters",
         "developer-tools",
-        "devsecops",
-        "dmarc",
-        "email-deliverability",
-        "geo",
-        "github-actions",
-        "llms-txt",
-        "lovable",
-        "pre-launch",
-        "saas",
-        "security",
-        "seo",
-        "spf",
-        "supabase",
-        "vibe-coding",
-        "web-security"
+        "free-tools",
+        "image-tools",
+        "javascript",
+        "online-tools",
+        "pdf-tools",
+        "text-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/zColdWater/launch-audit-reports",
-      "source_url": "https://github.com/zColdWater/launch-audit-reports",
-      "description": "2026 SaaS Launch Readiness Benchmarks (228 live SPF/DMARC & llms.txt/AI-search reports) + 10 fix guides + OmniForge v5.0 online web tools"
+      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
+      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
+      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
     },
     {
-      "slug_hint": "nyaproxy",
-      "name": "Nya-Foundation/NyaProxy",
+      "slug_hint": "500toolbox-tools-catalog",
+      "name": "roxprojects043-crypto/500toolbox-tools-catalog",
       "tags": [
-        "api-management",
-        "api-monitoring",
+        "catalog",
+        "dataset",
         "developer-tools",
-        "gemini-api",
-        "gemini-proxy",
-        "llm-tools",
-        "load-balancer",
-        "openai-proxy",
-        "python",
-        "rate-limiting"
+        "free-tools",
+        "image-tools",
+        "online-tools",
+        "pdf-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/Nya-Foundation/NyaProxy",
-      "source_url": "https://github.com/Nya-Foundation/NyaProxy",
-      "description": "NyaProxy acts like a smart, central manager for accessing various online services (APIs) – think AI tools (like OpenAI, Gemini, Anthropic), image generators, or almost any web service that uses access keys. It helps you use these services more reliably, efficiently, and securely."
+      "reason": "recent repo: https://github.com/roxprojects043-crypto/500toolbox-tools-catalog",
+      "source_url": "https://github.com/roxprojects043-crypto/500toolbox-tools-catalog",
+      "description": "Public dataset of 500+ free online tools in 20 categories, with tool name, category and direct URL. By Hami Tech. Live tools at 500toolbox.com"
+    },
+    {
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
+      "tags": [
+        "developer-tools",
+        "json",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
+        "online-tools",
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
+    },
+    {
+      "slug_hint": "html-video-maker",
+      "name": "tangguofeng/html-video-maker",
+      "tags": [
+        "developer-tools",
+        "html-css-js",
+        "html-to-video",
+        "mp4",
+        "web-animation"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/tangguofeng/html-video-maker",
+      "source_url": "https://github.com/tangguofeng/html-video-maker",
+      "description": "A free online tool for converting HTML, CSS, and JavaScript animations into MP4 videos directly in your browser."
+    },
+    {
+      "slug_hint": "convertlinx",
+      "name": "ashfaqazad/convertlinx",
+      "tags": [
+        "developer-tools",
+        "file-converter",
+        "free-tools",
+        "image-converter",
+        "image-tools",
+        "nextjs",
+        "online-tools",
+        "pdf-tools",
+        "qr-code-generator",
+        "reactjs",
+        "tailwindcss",
+        "utility-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
+      "source_url": "https://github.com/ashfaqazad/convertlinx",
+      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
+    },
+    {
+      "slug_hint": "it-tools",
+      "name": "CorentinTh/it-tools",
+      "tags": [
+        "converter",
+        "developer-productivity",
+        "developer-tools",
+        "frontend",
+        "javascript",
+        "productivity",
+        "tool",
+        "tools",
+        "typescript",
+        "vuejs",
+        "website"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
+      "source_url": "https://github.com/CorentinTh/it-tools",
+      "description": "Collection of handy online tools for developers, with great UX. "
+    },
+    {
+      "slug_hint": "labs64-github-io",
+      "name": "Labs64/labs64.github.io",
+      "tags": [
+        "base64-decoding",
+        "base64-encoding",
+        "developer",
+        "developer-tools",
+        "json-formatter",
+        "license-validation",
+        "netlicensing",
+        "tools",
+        "toolset",
+        "utilities",
+        "utility"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/Labs64/labs64.github.io",
+      "source_url": "https://github.com/Labs64/labs64.github.io",
+      "description": "Labs64 Developers Tools - Useful Online Tools for Developers such as Convertors, Formatters, Viewers, Minifiers, Validators und many others: XML, JSON, JavaScript, Java, C#, Python, SQL"
     }
   ],
-  "report": "reports/tool-scan-20261208.md"
+  "report": "reports/tool-scan-20261209.md"
 }
