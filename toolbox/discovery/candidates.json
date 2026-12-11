@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-10T14:32:00+08:00",
+  "scanned_at": "2026-12-11T16:19:04+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,77 +77,23 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
+      "slug_hint": "devtoolbox",
+      "name": "YuChuanhui3/devtoolbox",
       "tags": [
-        "base64",
-        "cron",
         "developer-tools",
+        "file-transfer",
         "json-formatter",
-        "jwt",
         "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
         "react",
+        "toolbox",
         "typescript",
-        "utilities",
-        "vite"
+        "vite",
+        "web-development"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
-      "slug_hint": "free-tools-hub",
-      "name": "slashman413/free-tools-hub",
-      "tags": [
-        "calculator",
-        "developer-tools",
-        "free-tools",
-        "no-signup",
-        "online-tools",
-        "privacy-first"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/slashman413/free-tools-hub",
-      "source_url": "https://github.com/slashman413/free-tools-hub",
-      "description": "🛠️ Free Tools Hub — 17 free online tools (calculators, dev tools, AI) in one deployable site"
-    },
-    {
-      "slug_hint": "it-tools",
-      "name": "CorentinTh/it-tools",
-      "tags": [
-        "converter",
-        "developer-productivity",
-        "developer-tools",
-        "frontend",
-        "javascript",
-        "productivity",
-        "tool",
-        "tools",
-        "typescript",
-        "vuejs",
-        "website"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
-      "source_url": "https://github.com/CorentinTh/it-tools",
-      "description": "Collection of handy online tools for developers, with great UX. "
+      "reason": "recent repo: https://github.com/YuChuanhui3/devtoolbox",
+      "source_url": "https://github.com/YuChuanhui3/devtoolbox",
+      "description": "Free bilingual (EN/中文) online developer toolbox — 91 browser-based tools: JSON formatter, encoding & encryption, regex, image compressor, QR codes, WebRTC LAN file transfer. No backend, data never leaves your device."
     },
     {
       "slug_hint": "online-json-formatter",
@@ -174,70 +120,74 @@
       "priority": "low",
       "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
       "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "40+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
+      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     },
     {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
+      "slug_hint": "brasil-ferramentas",
+      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
       "tags": [
-        "calculators",
-        "converters",
+        "css-generators",
+        "data-validation",
         "developer-tools",
-        "free-tools",
-        "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
-      "slug_hint": "devtinytools",
-      "name": "xushoulin/DevTinyTools",
-      "tags": [
-        "converter",
-        "developer-tools",
-        "formatter",
-        "javascript",
-        "json",
-        "json-tools",
-        "nextjs",
-        "typescript",
-        "validator",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
-      "source_url": "https://github.com/xushoulin/DevTinyTools",
-      "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
-    },
-    {
-      "slug_hint": "toolfrnd",
-      "name": "Asadilyas1/toolfrnd",
-      "tags": [
-        "browser-tools",
-        "calculators",
-        "developer-tools",
-        "free-tools-for-small-business",
-        "free-tools-online",
-        "jamstack",
-        "no-signup",
-        "online-tools",
-        "open-source-tools",
         "privacy-first",
-        "seo-tools",
-        "static-site",
-        "unit-converter",
-        "vanilla-javascript"
+        "react",
+        "typescript",
+        "utilities",
+        "vite"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/Asadilyas1/toolfrnd",
-      "source_url": "https://github.com/Asadilyas1/toolfrnd",
-      "description": "35+ free browser-based online tools. No signup, no tracking, no uploads. Calculators, converters, developer utilities. Vanilla HTML/JS. MIT licensed."
+      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
+    },
+    {
+      "slug_hint": "cubeux-pub",
+      "name": "0xMattClark/cubeux-pub",
+      "tags": [
+        "browser-based",
+        "browser-games",
+        "client-side",
+        "cubeux",
+        "desktop-experience",
+        "developer-tools",
+        "exif-remover",
+        "file-compressor",
+        "file-converter",
+        "file-tools",
+        "free-tools-online",
+        "image-tools",
+        "local-processing",
+        "no-upload",
+        "online-tools",
+        "privacy-first",
+        "productivity-tools",
+        "toolbox",
+        "web-app",
+        "web-desktop"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/0xMattClark/cubeux-pub",
+      "source_url": "https://github.com/0xMattClark/cubeux-pub",
+      "description": "CubeUX — Free, privacy-first online tools with a desktop OS-like experience. Convert, compress and manage files locally in your browser. Official product and community hub."
+    },
+    {
+      "slug_hint": "ha-good-tools",
+      "name": "redchupa/ha_good_tools",
+      "tags": [
+        "developer-tools",
+        "haos",
+        "hassio-addons",
+        "home-assistant",
+        "home-assistant-addon",
+        "home-assistant-apps",
+        "homeassistant",
+        "ingress",
+        "utilities"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/redchupa/ha_good_tools",
+      "source_url": "https://github.com/redchupa/ha_good_tools",
+      "description": "Home Assistant App: Modernized All-in-One Online Utility & Developer Tools (Ingress Ready)"
     },
     {
       "slug_hint": "naab-tools",
@@ -270,22 +220,86 @@
       "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
     },
     {
-      "slug_hint": "500toolbox-tools-catalog",
-      "name": "roxprojects043-crypto/500toolbox-tools-catalog",
+      "slug_hint": "toolverse",
+      "name": "Surya-1301/Toolverse",
       "tags": [
-        "catalog",
-        "dataset",
+        "android",
+        "converter",
         "developer-tools",
-        "free-tools",
+        "file-sharing",
+        "formatter",
         "image-tools",
-        "online-tools",
-        "pdf-tools"
+        "open-source",
+        "pdf-tools",
+        "url-shortener",
+        "utility-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/roxprojects043-crypto/500toolbox-tools-catalog",
-      "source_url": "https://github.com/roxprojects043-crypto/500toolbox-tools-catalog",
-      "description": "Public dataset of 500+ free online tools in 20 categories, with tool name, category and direct URL. By Hami Tech. Live tools at 500toolbox.com"
+      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
+      "source_url": "https://github.com/Surya-1301/Toolverse",
+      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
+    },
+    {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+    },
+    {
+      "slug_hint": "convertlinx",
+      "name": "ashfaqazad/convertlinx",
+      "tags": [
+        "developer-tools",
+        "file-converter",
+        "free-tools",
+        "image-converter",
+        "image-tools",
+        "nextjs",
+        "online-tools",
+        "pdf-tools",
+        "qr-code-generator",
+        "reactjs",
+        "tailwindcss",
+        "utility-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
+      "source_url": "https://github.com/ashfaqazad/convertlinx",
+      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
+    },
+    {
+      "slug_hint": "devtinytools",
+      "name": "xushoulin/DevTinyTools",
+      "tags": [
+        "converter",
+        "developer-tools",
+        "formatter",
+        "javascript",
+        "json",
+        "json-tools",
+        "nextjs",
+        "typescript",
+        "validator",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
+      "source_url": "https://github.com/xushoulin/DevTinyTools",
+      "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
     }
   ],
-  "report": "reports/tool-scan-20261210.md"
+  "report": "reports/tool-scan-20261211.md"
 }
