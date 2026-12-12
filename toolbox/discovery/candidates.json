@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-11T16:19:04+08:00",
+  "scanned_at": "2026-12-12T16:34:01+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,23 +77,76 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "devtoolbox",
-      "name": "YuChuanhui3/devtoolbox",
+      "slug_hint": "toolsmaya",
+      "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
+        "browser-tools",
+        "calculators",
         "developer-tools",
-        "file-transfer",
-        "json-formatter",
+        "finance-calculators",
+        "free-tools",
+        "image-converter",
+        "local-first",
+        "no-upload",
+        "offline-tools",
         "online-tools",
-        "react",
-        "toolbox",
-        "typescript",
-        "vite",
-        "web-development"
+        "pdf-tools",
+        "privacy-tools",
+        "pwa",
+        "seo-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/YuChuanhui3/devtoolbox",
-      "source_url": "https://github.com/YuChuanhui3/devtoolbox",
-      "description": "Free bilingual (EN/中文) online developer toolbox — 91 browser-based tools: JSON formatter, encoding & encryption, regex, image compressor, QR codes, WebRTC LAN file transfer. No backend, data never leaves your device."
+      "reason": "recent repo: https://github.com/paresh101p-jpg/ToolsMaya",
+      "source_url": "https://github.com/paresh101p-jpg/ToolsMaya",
+      "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
+    },
+    {
+      "slug_hint": "goimagekitpro",
+      "name": "imagekitpro/goimagekitpro",
+      "tags": [
+        "base64",
+        "browser-tools",
+        "color-picker",
+        "developer-tools",
+        "free-tools-of-development",
+        "image-compressor",
+        "image-converter",
+        "image-resizer",
+        "image-tools",
+        "json-formatter",
+        "password-generator",
+        "privacy-first",
+        "qr-code-generator",
+        "uuid-generator",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/imagekitpro/goimagekitpro",
+      "source_url": "https://github.com/imagekitpro/goimagekitpro",
+      "description": "Free online image tools & developer utilities. Compress, convert, resize images, generate QR codes, format JSON, and more. 100% browser-based, no signup."
+    },
+    {
+      "slug_hint": "convertlinx",
+      "name": "ashfaqazad/convertlinx",
+      "tags": [
+        "developer-tools",
+        "file-converter",
+        "free-tools",
+        "image-converter",
+        "image-tools",
+        "nextjs",
+        "online-tools",
+        "pdf-tools",
+        "qr-code-generator",
+        "reactjs",
+        "tailwindcss",
+        "utility-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
+      "source_url": "https://github.com/ashfaqazad/convertlinx",
+      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
     },
     {
       "slug_hint": "online-json-formatter",
@@ -141,6 +194,92 @@
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+    },
+    {
+      "slug_hint": "toolverse",
+      "name": "Surya-1301/Toolverse",
+      "tags": [
+        "android",
+        "converter",
+        "developer-tools",
+        "file-sharing",
+        "formatter",
+        "image-tools",
+        "open-source",
+        "pdf-tools",
+        "url-shortener",
+        "utility-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
+      "source_url": "https://github.com/Surya-1301/Toolverse",
+      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
+    },
+    {
+      "slug_hint": "exponentiallydigital",
+      "name": "ExponentiallyDigital/ExponentiallyDigital",
+      "tags": [
+        "agile",
+        "android",
+        "consulting",
+        "data-analysis",
+        "delivery",
+        "developer-tools",
+        "devops",
+        "financial-services",
+        "go",
+        "golang",
+        "infrstructure",
+        "jira",
+        "leadership",
+        "lua",
+        "powershell",
+        "powershell-script",
+        "release-management",
+        "scrum",
+        "world-of-warcraft-addon"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
+    },
+    {
+      "slug_hint": "devtoolbox",
+      "name": "YuChuanhui3/devtoolbox",
+      "tags": [
+        "developer-tools",
+        "file-transfer",
+        "json-formatter",
+        "online-tools",
+        "react",
+        "toolbox",
+        "typescript",
+        "vite",
+        "web-development"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/YuChuanhui3/devtoolbox",
+      "source_url": "https://github.com/YuChuanhui3/devtoolbox",
+      "description": "Free bilingual (EN/中文) online developer toolbox — 91 browser-based tools: JSON formatter, encoding & encryption, regex, image compressor, QR codes, WebRTC LAN file transfer. No backend, data never leaves your device."
+    },
+    {
       "slug_hint": "cubeux-pub",
       "name": "0xMattClark/cubeux-pub",
       "tags": [
@@ -169,137 +308,7 @@
       "reason": "recent repo: https://github.com/0xMattClark/cubeux-pub",
       "source_url": "https://github.com/0xMattClark/cubeux-pub",
       "description": "CubeUX — Free, privacy-first online tools with a desktop OS-like experience. Convert, compress and manage files locally in your browser. Official product and community hub."
-    },
-    {
-      "slug_hint": "ha-good-tools",
-      "name": "redchupa/ha_good_tools",
-      "tags": [
-        "developer-tools",
-        "haos",
-        "hassio-addons",
-        "home-assistant",
-        "home-assistant-addon",
-        "home-assistant-apps",
-        "homeassistant",
-        "ingress",
-        "utilities"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/redchupa/ha_good_tools",
-      "source_url": "https://github.com/redchupa/ha_good_tools",
-      "description": "Home Assistant App: Modernized All-in-One Online Utility & Developer Tools (Ingress Ready)"
-    },
-    {
-      "slug_hint": "naab-tools",
-      "name": "NaaBTech/naab-tools",
-      "tags": [
-        "aes-256",
-        "agpl-3",
-        "chmod",
-        "client-side",
-        "cron",
-        "cryptography",
-        "developer-tools",
-        "devtools",
-        "json",
-        "jwt",
-        "naab-tech",
-        "naabtech",
-        "nettools",
-        "privacy-first",
-        "pwa",
-        "regex",
-        "sectools",
-        "security-tools",
-        "vanilla-javascript",
-        "zero-dependencies"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
-      "source_url": "https://github.com/NaaBTech/naab-tools",
-      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
-    },
-    {
-      "slug_hint": "toolverse",
-      "name": "Surya-1301/Toolverse",
-      "tags": [
-        "android",
-        "converter",
-        "developer-tools",
-        "file-sharing",
-        "formatter",
-        "image-tools",
-        "open-source",
-        "pdf-tools",
-        "url-shortener",
-        "utility-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
-      "source_url": "https://github.com/Surya-1301/Toolverse",
-      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
-    },
-    {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
-      "tags": [
-        "base64",
-        "cron",
-        "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
-      "slug_hint": "convertlinx",
-      "name": "ashfaqazad/convertlinx",
-      "tags": [
-        "developer-tools",
-        "file-converter",
-        "free-tools",
-        "image-converter",
-        "image-tools",
-        "nextjs",
-        "online-tools",
-        "pdf-tools",
-        "qr-code-generator",
-        "reactjs",
-        "tailwindcss",
-        "utility-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
-      "source_url": "https://github.com/ashfaqazad/convertlinx",
-      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
-    },
-    {
-      "slug_hint": "devtinytools",
-      "name": "xushoulin/DevTinyTools",
-      "tags": [
-        "converter",
-        "developer-tools",
-        "formatter",
-        "javascript",
-        "json",
-        "json-tools",
-        "nextjs",
-        "typescript",
-        "validator",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
-      "source_url": "https://github.com/xushoulin/DevTinyTools",
-      "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
     }
   ],
-  "report": "reports/tool-scan-20261211.md"
+  "report": "reports/tool-scan-20261212.md"
 }
