@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-12T16:34:01+08:00",
+  "scanned_at": "2026-12-13T14:43:37+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,76 +77,50 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "toolsmaya",
-      "name": "paresh101p-jpg/ToolsMaya",
+      "slug_hint": "smallwebapps",
+      "name": "LucasHenriqueDiniz/smallwebapps",
       "tags": [
-        "browser-tools",
-        "calculators",
+        "astro",
+        "browser",
         "developer-tools",
-        "finance-calculators",
-        "free-tools",
-        "image-converter",
-        "local-first",
-        "no-upload",
-        "offline-tools",
-        "online-tools",
-        "pdf-tools",
-        "privacy-tools",
-        "pwa",
-        "seo-tools"
+        "free",
+        "images",
+        "javascript",
+        "offline",
+        "online",
+        "optimizer",
+        "pdf",
+        "privacy",
+        "privacy-first",
+        "privacy-focused",
+        "react",
+        "tools",
+        "utilities",
+        "web-app",
+        "youtube"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/paresh101p-jpg/ToolsMaya",
-      "source_url": "https://github.com/paresh101p-jpg/ToolsMaya",
-      "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
+      "reason": "recent repo: https://github.com/LucasHenriqueDiniz/smallwebapps",
+      "source_url": "https://github.com/LucasHenriqueDiniz/smallwebapps",
+      "description": "Free, fast, private browser-based tools"
     },
     {
-      "slug_hint": "goimagekitpro",
-      "name": "imagekitpro/goimagekitpro",
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
       "tags": [
         "base64",
-        "browser-tools",
-        "color-picker",
+        "cron",
         "developer-tools",
-        "free-tools-of-development",
-        "image-compressor",
-        "image-converter",
-        "image-resizer",
-        "image-tools",
         "json-formatter",
-        "password-generator",
-        "privacy-first",
-        "qr-code-generator",
-        "uuid-generator",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/imagekitpro/goimagekitpro",
-      "source_url": "https://github.com/imagekitpro/goimagekitpro",
-      "description": "Free online image tools & developer utilities. Compress, convert, resize images, generate QR codes, format JSON, and more. 100% browser-based, no signup."
-    },
-    {
-      "slug_hint": "convertlinx",
-      "name": "ashfaqazad/convertlinx",
-      "tags": [
-        "developer-tools",
-        "file-converter",
-        "free-tools",
-        "image-converter",
-        "image-tools",
-        "nextjs",
+        "jwt",
         "online-tools",
-        "pdf-tools",
-        "qr-code-generator",
-        "reactjs",
-        "tailwindcss",
-        "utility-tools",
-        "web-tools"
+        "regex",
+        "typescript"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
-      "source_url": "https://github.com/ashfaqazad/convertlinx",
-      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
     },
     {
       "slug_hint": "online-json-formatter",
@@ -194,22 +168,28 @@
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
+      "slug_hint": "toolsmaya",
+      "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
-        "base64",
-        "cron",
+        "browser-tools",
+        "calculators",
         "developer-tools",
-        "json-formatter",
-        "jwt",
+        "finance-calculators",
+        "free-tools",
+        "image-converter",
+        "local-first",
+        "no-upload",
+        "offline-tools",
         "online-tools",
-        "regex",
-        "typescript"
+        "pdf-tools",
+        "privacy-tools",
+        "pwa",
+        "seo-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+      "reason": "recent repo: https://github.com/paresh101p-jpg/ToolsMaya",
+      "source_url": "https://github.com/paresh101p-jpg/ToolsMaya",
+      "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
     },
     {
       "slug_hint": "toolverse",
@@ -261,54 +241,78 @@
       "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
     },
     {
-      "slug_hint": "devtoolbox",
-      "name": "YuChuanhui3/devtoolbox",
+      "slug_hint": "toolfrnd",
+      "name": "Asadilyas1/toolfrnd",
       "tags": [
+        "browser-tools",
+        "calculators",
         "developer-tools",
-        "file-transfer",
-        "json-formatter",
+        "free-tools-for-small-business",
+        "free-tools-online",
+        "jamstack",
+        "no-signup",
         "online-tools",
-        "react",
-        "toolbox",
-        "typescript",
-        "vite",
-        "web-development"
+        "open-source-tools",
+        "privacy-first",
+        "seo-tools",
+        "static-site",
+        "unit-converter",
+        "vanilla-javascript"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/YuChuanhui3/devtoolbox",
-      "source_url": "https://github.com/YuChuanhui3/devtoolbox",
-      "description": "Free bilingual (EN/中文) online developer toolbox — 91 browser-based tools: JSON formatter, encoding & encryption, regex, image compressor, QR codes, WebRTC LAN file transfer. No backend, data never leaves your device."
+      "reason": "recent repo: https://github.com/Asadilyas1/toolfrnd",
+      "source_url": "https://github.com/Asadilyas1/toolfrnd",
+      "description": "47+ free browser-based online tools. No signup, no tracking, no uploads. Calculators, converters, developer utilities. Vanilla HTML/JS. MIT licensed."
     },
     {
-      "slug_hint": "cubeux-pub",
-      "name": "0xMattClark/cubeux-pub",
+      "slug_hint": "toolzen",
+      "name": "Jaydip212/toolzen",
       "tags": [
-        "browser-based",
-        "browser-games",
-        "client-side",
-        "cubeux",
-        "desktop-experience",
+        "aeo",
         "developer-tools",
-        "exif-remover",
-        "file-compressor",
-        "file-converter",
-        "file-tools",
-        "free-tools-online",
-        "image-tools",
-        "local-processing",
-        "no-upload",
+        "free-tools",
+        "geo",
+        "json-ld",
         "online-tools",
         "privacy-first",
-        "productivity-tools",
-        "toolbox",
-        "web-app",
-        "web-desktop"
+        "react",
+        "seo",
+        "tailwindcss",
+        "typescript",
+        "utilities",
+        "vite",
+        "web-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/0xMattClark/cubeux-pub",
-      "source_url": "https://github.com/0xMattClark/cubeux-pub",
-      "description": "CubeUX — Free, privacy-first online tools with a desktop OS-like experience. Convert, compress and manage files locally in your browser. Official product and community hub."
+      "reason": "recent repo: https://github.com/Jaydip212/toolzen",
+      "source_url": "https://github.com/Jaydip212/toolzen",
+      "description": "TOOLZEN — Every Tool. One Place. A free, privacy-first online tools platform. React + Vite + TypeScript, with SEO/AEO/GEO built in."
+    },
+    {
+      "slug_hint": "goimagekitpro",
+      "name": "imagekitpro/goimagekitpro",
+      "tags": [
+        "base64",
+        "browser-tools",
+        "color-picker",
+        "developer-tools",
+        "free-tools-of-development",
+        "image-compressor",
+        "image-converter",
+        "image-resizer",
+        "image-tools",
+        "json-formatter",
+        "password-generator",
+        "privacy-first",
+        "qr-code-generator",
+        "uuid-generator",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/imagekitpro/goimagekitpro",
+      "source_url": "https://github.com/imagekitpro/goimagekitpro",
+      "description": "Free online image tools & developer utilities. Compress, convert, resize images, generate QR codes, format JSON, and more. 100% browser-based, no signup."
     }
   ],
-  "report": "reports/tool-scan-20261212.md"
+  "report": "reports/tool-scan-20261213.md"
 }
