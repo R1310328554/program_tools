@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-15T21:08:40+08:00",
+  "scanned_at": "2026-12-16T15:50:59+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,6 +77,76 @@
   ],
   "github_pulse": [
     {
+      "slug_hint": "toolsaa-universal-toolkit",
+      "name": "GGXDMSW/toolsaa-universal-toolkit",
+      "tags": [
+        "browser-tools",
+        "client-side",
+        "developer-tools",
+        "finance-calculators",
+        "math-calculators",
+        "multilingual",
+        "online-calculators",
+        "privacy-first",
+        "toolsaa",
+        "unit-converters",
+        "web-utilities",
+        "zero-upload"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/GGXDMSW/toolsaa-universal-toolkit",
+      "source_url": "https://github.com/GGXDMSW/toolsaa-universal-toolkit",
+      "description": "ToolsAA builds 1,232+ free, 100% client-side online calculators, converters & developer tools in 6 languages — instant browser execution with zero data uploads."
+    },
+    {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+    },
+    {
+      "slug_hint": "cubeux-pub",
+      "name": "0xMattClark/cubeux-pub",
+      "tags": [
+        "browser-based",
+        "browser-games",
+        "client-side",
+        "cubeux",
+        "desktop-experience",
+        "developer-tools",
+        "exif-remover",
+        "file-compressor",
+        "file-converter",
+        "file-tools",
+        "free-tools-online",
+        "image-tools",
+        "local-processing",
+        "no-upload",
+        "online-tools",
+        "privacy-first",
+        "productivity-tools",
+        "toolbox",
+        "web-app",
+        "web-desktop"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/0xMattClark/cubeux-pub",
+      "source_url": "https://github.com/0xMattClark/cubeux-pub",
+      "description": "CubeUX — Free, privacy-first online tools with a desktop OS-like experience. Convert, compress and manage files locally in your browser. Official product and community hub."
+    },
+    {
       "slug_hint": "toolsmaya",
       "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
@@ -99,6 +169,81 @@
       "reason": "recent repo: https://github.com/paresh101p-jpg/ToolsMaya",
       "source_url": "https://github.com/paresh101p-jpg/ToolsMaya",
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
+    },
+    {
+      "slug_hint": "brasil-ferramentas",
+      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
+      "tags": [
+        "css-generators",
+        "data-validation",
+        "developer-tools",
+        "privacy-first",
+        "react",
+        "typescript",
+        "utilities",
+        "vite"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
+    },
+    {
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
+      "tags": [
+        "developer-tools",
+        "json",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
+        "online-tools",
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
+    },
+    {
+      "slug_hint": "naab-tools",
+      "name": "NaaBTech/naab-tools",
+      "tags": [
+        "aes-256",
+        "agpl-3",
+        "chmod",
+        "client-side",
+        "cron",
+        "cryptography",
+        "developer-tools",
+        "devtools",
+        "json",
+        "jwt",
+        "naab-tech",
+        "naabtech",
+        "nettools",
+        "privacy-first",
+        "pwa",
+        "regex",
+        "sectools",
+        "security-tools",
+        "vanilla-javascript",
+        "zero-dependencies"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
+      "source_url": "https://github.com/NaaBTech/naab-tools",
+      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
     },
     {
       "slug_hint": "tools360pro",
@@ -140,24 +285,6 @@
       "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
     },
     {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
-        "react",
-        "typescript",
-        "utilities",
-        "vite"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
       "slug_hint": "devtinytools",
       "name": "xushoulin/DevTinyTools",
       "tags": [
@@ -176,127 +303,7 @@
       "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
       "source_url": "https://github.com/xushoulin/DevTinyTools",
       "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
-    },
-    {
-      "slug_hint": "toolfrnd",
-      "name": "Asadilyas1/toolfrnd",
-      "tags": [
-        "browser-tools",
-        "calculators",
-        "developer-tools",
-        "free-tools-for-small-business",
-        "free-tools-online",
-        "jamstack",
-        "no-signup",
-        "online-tools",
-        "open-source-tools",
-        "privacy-first",
-        "seo-tools",
-        "static-site",
-        "unit-converter",
-        "vanilla-javascript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Asadilyas1/toolfrnd",
-      "source_url": "https://github.com/Asadilyas1/toolfrnd",
-      "description": "47+ free browser-based online tools. No signup, no tracking, no uploads. Calculators, converters, developer utilities. Vanilla HTML/JS. MIT licensed."
-    },
-    {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
-      "tags": [
-        "base64",
-        "cron",
-        "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
-      "slug_hint": "it-tools",
-      "name": "CorentinTh/it-tools",
-      "tags": [
-        "converter",
-        "developer-productivity",
-        "developer-tools",
-        "frontend",
-        "javascript",
-        "productivity",
-        "tool",
-        "tools",
-        "typescript",
-        "vuejs",
-        "website"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
-      "source_url": "https://github.com/CorentinTh/it-tools",
-      "description": "Collection of handy online tools for developers, with great UX. "
-    },
-    {
-      "slug_hint": "naab-tools",
-      "name": "NaaBTech/naab-tools",
-      "tags": [
-        "aes-256",
-        "agpl-3",
-        "chmod",
-        "client-side",
-        "cron",
-        "cryptography",
-        "developer-tools",
-        "devtools",
-        "json",
-        "jwt",
-        "naab-tech",
-        "naabtech",
-        "nettools",
-        "privacy-first",
-        "pwa",
-        "regex",
-        "sectools",
-        "security-tools",
-        "vanilla-javascript",
-        "zero-dependencies"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
-      "source_url": "https://github.com/NaaBTech/naab-tools",
-      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
-    },
-    {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
-      "tags": [
-        "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     }
   ],
-  "report": "reports/tool-scan-20261215.md"
+  "report": "reports/tool-scan-20261216.md"
 }
