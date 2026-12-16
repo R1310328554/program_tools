@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-16T15:50:59+08:00",
+  "scanned_at": "2026-12-17T07:19:09+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,74 +77,31 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "toolsaa-universal-toolkit",
-      "name": "GGXDMSW/toolsaa-universal-toolkit",
-      "tags": [
-        "browser-tools",
-        "client-side",
-        "developer-tools",
-        "finance-calculators",
-        "math-calculators",
-        "multilingual",
-        "online-calculators",
-        "privacy-first",
-        "toolsaa",
-        "unit-converters",
-        "web-utilities",
-        "zero-upload"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/GGXDMSW/toolsaa-universal-toolkit",
-      "source_url": "https://github.com/GGXDMSW/toolsaa-universal-toolkit",
-      "description": "ToolsAA builds 1,232+ free, 100% client-side online calculators, converters & developer tools in 6 languages — instant browser execution with zero data uploads."
-    },
-    {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
-      "tags": [
-        "base64",
-        "cron",
-        "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
-      "slug_hint": "cubeux-pub",
-      "name": "0xMattClark/cubeux-pub",
+      "slug_hint": "weluvtool",
+      "name": "DBuzzy/weluvtool",
       "tags": [
         "browser-based",
-        "browser-games",
-        "client-side",
-        "cubeux",
-        "desktop-experience",
+        "compressor",
+        "convertor",
+        "convertor-utils",
+        "design-tools",
+        "developer-tool",
         "developer-tools",
-        "exif-remover",
-        "file-compressor",
-        "file-converter",
-        "file-tools",
-        "free-tools-online",
-        "image-tools",
-        "local-processing",
-        "no-upload",
-        "online-tools",
-        "privacy-first",
-        "productivity-tools",
-        "toolbox",
-        "web-app",
-        "web-desktop"
+        "javascript",
+        "javascript-library",
+        "offline",
+        "online",
+        "pdf",
+        "pdf-tools",
+        "pwa",
+        "sotware",
+        "tools",
+        "webassembly"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/0xMattClark/cubeux-pub",
-      "source_url": "https://github.com/0xMattClark/cubeux-pub",
-      "description": "CubeUX — Free, privacy-first online tools with a desktop OS-like experience. Convert, compress and manage files locally in your browser. Official product and community hub."
+      "reason": "recent repo: https://github.com/DBuzzy/weluvtool",
+      "source_url": "https://github.com/DBuzzy/weluvtool",
+      "description": "🛠️ An all-in-one, privacy-first utility suite featuring 54+ developer and design tools running 100% locally in the browser. Zero server uploads."
     },
     {
       "slug_hint": "toolsmaya",
@@ -171,6 +128,24 @@
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
     },
     {
+      "slug_hint": "anyconverter",
+      "name": "asammad48/AnyConverter",
+      "tags": [
+        "browser-tools",
+        "calculators",
+        "developer-tools",
+        "javascript",
+        "online-tools",
+        "pdf-tools",
+        "privacy",
+        "static-site"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/asammad48/AnyConverter",
+      "source_url": "https://github.com/asammad48/AnyConverter",
+      "description": "128+ free, private, client-side online tools: developer utilities, PDF editor, financial calculators, and converters in EN, ES, and DA."
+    },
+    {
       "slug_hint": "brasil-ferramentas",
       "name": "alessandrooliveirape-prog/Brasil-ferramentas",
       "tags": [
@@ -189,31 +164,24 @@
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
+      "slug_hint": "toolverse",
+      "name": "Surya-1301/Toolverse",
       "tags": [
+        "android",
+        "converter",
         "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
+        "file-sharing",
+        "formatter",
+        "image-tools",
+        "open-source",
+        "pdf-tools",
+        "url-shortener",
+        "utility-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
+      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
+      "source_url": "https://github.com/Surya-1301/Toolverse",
+      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
     },
     {
       "slug_hint": "naab-tools",
@@ -246,64 +214,102 @@
       "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
     },
     {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
+      "slug_hint": "zestbench",
+      "name": "ahmed-ashar/ZestBench",
       "tags": [
-        "calculators",
-        "converters",
+        "browser-tools",
+        "code-visualizer",
+        "css-generator",
+        "css-generators",
         "developer-tools",
-        "free-tools",
         "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
-      "slug_hint": "toolverse",
-      "name": "Surya-1301/Toolverse",
-      "tags": [
-        "android",
-        "converter",
-        "developer-tools",
-        "file-sharing",
-        "formatter",
-        "image-tools",
-        "open-source",
-        "pdf-tools",
-        "url-shortener",
-        "utility-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
-      "source_url": "https://github.com/Surya-1301/Toolverse",
-      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
-    },
-    {
-      "slug_hint": "devtinytools",
-      "name": "xushoulin/DevTinyTools",
-      "tags": [
-        "converter",
-        "developer-tools",
-        "formatter",
-        "javascript",
-        "json",
-        "json-tools",
         "nextjs",
-        "typescript",
-        "validator",
-        "web-tools"
+        "online-compiler",
+        "pdf-tools",
+        "sql-editor",
+        "tailwindcss",
+        "typescript"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
-      "source_url": "https://github.com/xushoulin/DevTinyTools",
-      "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
+      "reason": "recent repo: https://github.com/ahmed-ashar/ZestBench",
+      "source_url": "https://github.com/ahmed-ashar/ZestBench",
+      "description": "57 free browser-native tools & 18 online compilers with a step-by-step Code Visualizer, CSS generators, JSON/JWT/Regex dev tools, PDF utilities, and private image editors."
+    },
+    {
+      "slug_hint": "launch-audit-reports",
+      "name": "zColdWater/launch-audit-reports",
+      "tags": [
+        "ai-search",
+        "benchmarks",
+        "csp",
+        "cursor",
+        "developer-tools",
+        "devsecops",
+        "dmarc",
+        "email-deliverability",
+        "geo",
+        "github-actions",
+        "llms-txt",
+        "lovable",
+        "pre-launch",
+        "saas",
+        "security",
+        "seo",
+        "spf",
+        "supabase",
+        "vibe-coding",
+        "web-security"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/zColdWater/launch-audit-reports",
+      "source_url": "https://github.com/zColdWater/launch-audit-reports",
+      "description": "2026 SaaS Launch Readiness Benchmarks (228 live SPF/DMARC & llms.txt/AI-search reports) + 10 fix guides + OmniForge v5.0 online web tools"
+    },
+    {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+    },
+    {
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
+      "tags": [
+        "developer-tools",
+        "json",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
+        "online-tools",
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     }
   ],
-  "report": "reports/tool-scan-20261216.md"
+  "report": "reports/tool-scan-20261217.md"
 }
