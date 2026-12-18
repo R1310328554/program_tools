@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-18T04:55:50+08:00",
+  "scanned_at": "2026-12-19T04:55:48+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,30 +77,56 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "awesome-free-online-tools",
-      "name": "abdessamadbettal/awesome-free-online-tools",
+      "slug_hint": "sponsor-4eok-labs",
+      "name": "qordjr2037-ctrl/sponsor-4eok-labs",
       "tags": [
-        "awesome",
-        "awesome-freebies",
-        "awesome-list",
-        "creative-tools",
-        "creativity",
-        "design",
-        "design-tools",
+        "calculator",
+        "cli",
         "developer-tools",
-        "free",
-        "free-software",
-        "online-free-tools",
-        "productivity",
-        "productivity-tools",
-        "utilities",
-        "utility",
-        "websites"
+        "free-tools",
+        "funding",
+        "funding-yml",
+        "generator",
+        "github-actions",
+        "github-sponsors",
+        "go",
+        "linter",
+        "npm-package",
+        "open-source",
+        "sponsorship",
+        "validator",
+        "yaml"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/abdessamadbettal/awesome-free-online-tools",
-      "source_url": "https://github.com/abdessamadbettal/awesome-free-online-tools",
-      "description": "A curated list of free, browser-based tools for developers, designers, and everyone else — no sign-up, no install."
+      "reason": "recent repo: https://github.com/qordjr2037-ctrl/sponsor-4eok-labs",
+      "source_url": "https://github.com/qordjr2037-ctrl/sponsor-4eok-labs",
+      "description": "FUNDING.yml validator, checker and generator for the GitHub Sponsor button (online page, Go CLI, npm CLI). Free tools by 4eok Labs."
+    },
+    {
+      "slug_hint": "toolkitlife",
+      "name": "xiongfh2008/toolkitlife",
+      "tags": [
+        "calculators",
+        "client-side",
+        "developer-tools",
+        "free-tools",
+        "image-processing",
+        "nextjs",
+        "no-signup",
+        "online-tools",
+        "pdf-tools",
+        "privacy-first",
+        "productivity",
+        "react",
+        "tailwindcss",
+        "typescript",
+        "video-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/xiongfh2008/toolkitlife",
+      "source_url": "https://github.com/xiongfh2008/toolkitlife",
+      "description": "375 free online tools & calculators that run entirely in your browser - PDF, image, video, finance, health & more. No signup, no upload, no data stored."
     },
     {
       "slug_hint": "toolsmaya",
@@ -127,23 +153,40 @@
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
     },
     {
-      "slug_hint": "bitsflow",
-      "name": "siddiqui-saifullah/bitsflow",
+      "slug_hint": "controltreeviewer",
+      "name": "imPDA/ControlTreeViewer",
       "tags": [
-        "bitsflow",
         "developer-tools",
-        "free-tools-of-development",
-        "free-tools-online",
-        "image-tools",
-        "online-tools",
-        "pdf-tools",
-        "productivity-tools",
-        "web-utilities"
+        "elderscrolls-online-addon",
+        "elderscrollsonline",
+        "lua"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/siddiqui-saifullah/bitsflow",
-      "source_url": "https://github.com/siddiqui-saifullah/bitsflow",
-      "description": "Free online tools for PDF, images, developers and everyday tasks."
+      "reason": "recent repo: https://github.com/imPDA/ControlTreeViewer",
+      "source_url": "https://github.com/imPDA/ControlTreeViewer",
+      "description": "Developer tool for The Elder Scrolls Online: highlight any UI control to browse its top-level control tree, expand child controls, and inspect controls in Mer Torchbug or Zgoo."
+    },
+    {
+      "slug_hint": "zestbench",
+      "name": "ahmed-ashar/ZestBench",
+      "tags": [
+        "browser-tools",
+        "code-visualizer",
+        "css-generator",
+        "css-generators",
+        "developer-tools",
+        "image-tools",
+        "nextjs",
+        "online-compiler",
+        "pdf-tools",
+        "sql-editor",
+        "tailwindcss",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ahmed-ashar/ZestBench",
+      "source_url": "https://github.com/ahmed-ashar/ZestBench",
+      "description": "57 free browser-native tools & 18 online compilers with a step-by-step Code Visualizer, CSS generators, JSON/JWT/Regex dev tools, PDF utilities, and private image editors."
     },
     {
       "slug_hint": "brasil-ferramentas",
@@ -182,33 +225,6 @@
       "description": "128+ free, private, client-side online tools: developer utilities, PDF editor, financial calculators, and converters in EN, ES, and DA."
     },
     {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
-      "tags": [
-        "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
-    },
-    {
       "slug_hint": "dev-tools",
       "name": "yqh-core/dev-tools",
       "tags": [
@@ -227,72 +243,49 @@
       "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
     },
     {
-      "slug_hint": "toolverse",
-      "name": "Surya-1301/Toolverse",
+      "slug_hint": "html-video-maker",
+      "name": "tangguofeng/html-video-maker",
       "tags": [
+        "developer-tools",
+        "html-css-js",
+        "html-to-video",
+        "mp4",
+        "web-animation"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/tangguofeng/html-video-maker",
+      "source_url": "https://github.com/tangguofeng/html-video-maker",
+      "description": "A free online tool for converting HTML, CSS, and JavaScript animations into MP4 videos directly in your browser."
+    },
+    {
+      "slug_hint": "exponentiallydigital",
+      "name": "ExponentiallyDigital/ExponentiallyDigital",
+      "tags": [
+        "agile",
         "android",
-        "converter",
+        "consulting",
+        "data-analysis",
+        "delivery",
         "developer-tools",
-        "file-sharing",
-        "formatter",
-        "image-tools",
-        "open-source",
-        "pdf-tools",
-        "url-shortener",
-        "utility-tools"
+        "devops",
+        "financial-services",
+        "go",
+        "golang",
+        "infrstructure",
+        "jira",
+        "leadership",
+        "lua",
+        "powershell",
+        "powershell-script",
+        "release-management",
+        "scrum",
+        "world-of-warcraft-addon"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
-      "source_url": "https://github.com/Surya-1301/Toolverse",
-      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
-    },
-    {
-      "slug_hint": "devtinytools",
-      "name": "xushoulin/DevTinyTools",
-      "tags": [
-        "converter",
-        "developer-tools",
-        "formatter",
-        "javascript",
-        "json",
-        "json-tools",
-        "nextjs",
-        "typescript",
-        "validator",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
-      "source_url": "https://github.com/xushoulin/DevTinyTools",
-      "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
-    },
-    {
-      "slug_hint": "weluvtool",
-      "name": "DBuzzy/weluvtool",
-      "tags": [
-        "browser-based",
-        "compressor",
-        "convertor",
-        "convertor-utils",
-        "design-tools",
-        "developer-tool",
-        "developer-tools",
-        "javascript",
-        "javascript-library",
-        "offline",
-        "online",
-        "pdf",
-        "pdf-tools",
-        "pwa",
-        "sotware",
-        "tools",
-        "webassembly"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/DBuzzy/weluvtool",
-      "source_url": "https://github.com/DBuzzy/weluvtool",
-      "description": "🛠️ An all-in-one, privacy-first utility suite featuring 54+ developer and design tools running 100% locally in the browser. Zero server uploads."
+      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
     }
   ],
-  "report": "reports/tool-scan-20261218.md"
+  "report": "reports/tool-scan-20261219.md"
 }
