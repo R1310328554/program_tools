@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-13T14:48:46+08:00",
+  "scanned_at": "2026-12-20T04:09:58+08:00",
   "scan_type": "weekly_global",
   "installed_count": 95,
   "gap_count": 18,
@@ -320,7 +320,7 @@
       "tools-sync-check"
     ]
   },
-  "report": "reports/weekly-global-scan-20261213.md",
+  "report": "reports/weekly-global-scan-20261220.md",
   "readme_hits": [
     {
       "source": "DevToys Web Pro",
