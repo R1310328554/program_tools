@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-19T04:55:48+08:00",
+  "scanned_at": "2026-12-20T04:01:03+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,58 +77,6 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "sponsor-4eok-labs",
-      "name": "qordjr2037-ctrl/sponsor-4eok-labs",
-      "tags": [
-        "calculator",
-        "cli",
-        "developer-tools",
-        "free-tools",
-        "funding",
-        "funding-yml",
-        "generator",
-        "github-actions",
-        "github-sponsors",
-        "go",
-        "linter",
-        "npm-package",
-        "open-source",
-        "sponsorship",
-        "validator",
-        "yaml"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/qordjr2037-ctrl/sponsor-4eok-labs",
-      "source_url": "https://github.com/qordjr2037-ctrl/sponsor-4eok-labs",
-      "description": "FUNDING.yml validator, checker and generator for the GitHub Sponsor button (online page, Go CLI, npm CLI). Free tools by 4eok Labs."
-    },
-    {
-      "slug_hint": "toolkitlife",
-      "name": "xiongfh2008/toolkitlife",
-      "tags": [
-        "calculators",
-        "client-side",
-        "developer-tools",
-        "free-tools",
-        "image-processing",
-        "nextjs",
-        "no-signup",
-        "online-tools",
-        "pdf-tools",
-        "privacy-first",
-        "productivity",
-        "react",
-        "tailwindcss",
-        "typescript",
-        "video-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/xiongfh2008/toolkitlife",
-      "source_url": "https://github.com/xiongfh2008/toolkitlife",
-      "description": "375 free online tools & calculators that run entirely in your browser - PDF, image, video, finance, health & more. No signup, no upload, no data stored."
-    },
-    {
       "slug_hint": "toolsmaya",
       "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
@@ -153,40 +101,22 @@
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
     },
     {
-      "slug_hint": "controltreeviewer",
-      "name": "imPDA/ControlTreeViewer",
-      "tags": [
-        "developer-tools",
-        "elderscrolls-online-addon",
-        "elderscrollsonline",
-        "lua"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/imPDA/ControlTreeViewer",
-      "source_url": "https://github.com/imPDA/ControlTreeViewer",
-      "description": "Developer tool for The Elder Scrolls Online: highlight any UI control to browse its top-level control tree, expand child controls, and inspect controls in Mer Torchbug or Zgoo."
-    },
-    {
-      "slug_hint": "zestbench",
-      "name": "ahmed-ashar/ZestBench",
+      "slug_hint": "anyconverter",
+      "name": "asammad48/AnyConverter",
       "tags": [
         "browser-tools",
-        "code-visualizer",
-        "css-generator",
-        "css-generators",
+        "calculators",
         "developer-tools",
-        "image-tools",
-        "nextjs",
-        "online-compiler",
+        "javascript",
+        "online-tools",
         "pdf-tools",
-        "sql-editor",
-        "tailwindcss",
-        "typescript"
+        "privacy",
+        "static-site"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/ahmed-ashar/ZestBench",
-      "source_url": "https://github.com/ahmed-ashar/ZestBench",
-      "description": "57 free browser-native tools & 18 online compilers with a step-by-step Code Visualizer, CSS generators, JSON/JWT/Regex dev tools, PDF utilities, and private image editors."
+      "reason": "recent repo: https://github.com/asammad48/AnyConverter",
+      "source_url": "https://github.com/asammad48/AnyConverter",
+      "description": "128+ free, private, client-side online tools: developer utilities, PDF editor, financial calculators, and converters in EN, ES, and DA."
     },
     {
       "slug_hint": "brasil-ferramentas",
@@ -207,22 +137,24 @@
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
-      "slug_hint": "anyconverter",
-      "name": "asammad48/AnyConverter",
+      "slug_hint": "toolverse",
+      "name": "Surya-1301/Toolverse",
       "tags": [
-        "browser-tools",
-        "calculators",
+        "android",
+        "converter",
         "developer-tools",
-        "javascript",
-        "online-tools",
+        "file-sharing",
+        "formatter",
+        "image-tools",
+        "open-source",
         "pdf-tools",
-        "privacy",
-        "static-site"
+        "url-shortener",
+        "utility-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/asammad48/AnyConverter",
-      "source_url": "https://github.com/asammad48/AnyConverter",
-      "description": "128+ free, private, client-side online tools: developer utilities, PDF editor, financial calculators, and converters in EN, ES, and DA."
+      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
+      "source_url": "https://github.com/Surya-1301/Toolverse",
+      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
     },
     {
       "slug_hint": "dev-tools",
@@ -241,21 +173,6 @@
       "reason": "recent repo: https://github.com/yqh-core/dev-tools",
       "source_url": "https://github.com/yqh-core/dev-tools",
       "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
-      "slug_hint": "html-video-maker",
-      "name": "tangguofeng/html-video-maker",
-      "tags": [
-        "developer-tools",
-        "html-css-js",
-        "html-to-video",
-        "mp4",
-        "web-animation"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/tangguofeng/html-video-maker",
-      "source_url": "https://github.com/tangguofeng/html-video-maker",
-      "description": "A free online tool for converting HTML, CSS, and JavaScript animations into MP4 videos directly in your browser."
     },
     {
       "slug_hint": "exponentiallydigital",
@@ -285,7 +202,88 @@
       "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
       "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
       "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
+    },
+    {
+      "slug_hint": "toolstack",
+      "name": "onblog/toolstack",
+      "tags": [
+        "astro",
+        "base64",
+        "cloudflare-workers",
+        "developer-tools",
+        "json-formatter",
+        "local-first",
+        "online-tools",
+        "privacy",
+        "toolbox",
+        "toolstack"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/onblog/toolstack",
+      "source_url": "https://github.com/onblog/toolstack",
+      "description": "Free bilingual online toolbox with 111 browser-side tools — JSON, encoding, text, images, PDF and everyday calculators. 工具栈：111 个在浏览器本地运行的双语在线工具。"
+    },
+    {
+      "slug_hint": "controltreeviewer",
+      "name": "imPDA/ControlTreeViewer",
+      "tags": [
+        "developer-tools",
+        "elderscrolls-online-addon",
+        "elderscrollsonline",
+        "lua"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/imPDA/ControlTreeViewer",
+      "source_url": "https://github.com/imPDA/ControlTreeViewer",
+      "description": "Developer tool for The Elder Scrolls Online: highlight any UI control to browse its top-level control tree, expand child controls, and inspect controls in Mer Torchbug or Zgoo."
+    },
+    {
+      "slug_hint": "it-tools",
+      "name": "CorentinTh/it-tools",
+      "tags": [
+        "converter",
+        "developer-productivity",
+        "developer-tools",
+        "frontend",
+        "javascript",
+        "productivity",
+        "tool",
+        "tools",
+        "typescript",
+        "vuejs",
+        "website"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/CorentinTh/it-tools",
+      "source_url": "https://github.com/CorentinTh/it-tools",
+      "description": "Collection of handy online tools for developers, with great UX. "
+    },
+    {
+      "slug_hint": "toolkitlife",
+      "name": "xiongfh2008/toolkitlife",
+      "tags": [
+        "calculators",
+        "client-side",
+        "developer-tools",
+        "free-tools",
+        "image-processing",
+        "nextjs",
+        "no-signup",
+        "online-tools",
+        "pdf-tools",
+        "privacy-first",
+        "productivity",
+        "react",
+        "tailwindcss",
+        "typescript",
+        "video-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/xiongfh2008/toolkitlife",
+      "source_url": "https://github.com/xiongfh2008/toolkitlife",
+      "description": "375 free online tools & calculators that run entirely in your browser - PDF, image, video, finance, health & more. No signup, no upload, no data stored."
     }
   ],
-  "report": "reports/tool-scan-20261219.md"
+  "report": "reports/tool-scan-20261220.md"
 }
