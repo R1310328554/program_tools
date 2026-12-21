@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-21T04:26:17+08:00",
+  "scanned_at": "2026-12-22T07:26:08+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,6 +77,77 @@
   ],
   "github_pulse": [
     {
+      "slug_hint": "zestbench",
+      "name": "ahmed-ashar/ZestBench",
+      "tags": [
+        "browser-tools",
+        "code-visualizer",
+        "css-generator",
+        "css-generators",
+        "developer-tools",
+        "image-tools",
+        "nextjs",
+        "online-compiler",
+        "pdf-tools",
+        "sql-editor",
+        "tailwindcss",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ahmed-ashar/ZestBench",
+      "source_url": "https://github.com/ahmed-ashar/ZestBench",
+      "description": "57 free browser-native tools & 18 online compilers with a step-by-step Code Visualizer, CSS generators, JSON/JWT/Regex dev tools, PDF utilities, and private image editors."
+    },
+    {
+      "slug_hint": "online-tools",
+      "name": "PocketLabNetwork-pixel/online-tools",
+      "tags": [
+        "browser-based",
+        "calculator",
+        "calculators",
+        "data-conversion",
+        "developer-tools",
+        "developer-utilitie",
+        "file-converter",
+        "free-tools",
+        "image-processing",
+        "json",
+        "json-formatter",
+        "online-tools",
+        "pdf",
+        "pdf-tools",
+        "productivity",
+        "sql",
+        "sql-formatter",
+        "utilities",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/PocketLabNetwork-pixel/online-tools",
+      "source_url": "https://github.com/PocketLabNetwork-pixel/online-tools",
+      "description": "413 free online developer tools, calculators, PDF and image utilities. No installation required."
+    },
+    {
+      "slug_hint": "unfck",
+      "name": "shubhamjh15/unfck",
+      "tags": [
+        "browser-tools",
+        "developer-tools",
+        "ffmpeg-wasm",
+        "image-compression",
+        "nextjs",
+        "online-tools",
+        "open-source",
+        "pdf-tools",
+        "privacy",
+        "webassembly"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/shubhamjh15/unfck",
+      "source_url": "https://github.com/shubhamjh15/unfck",
+      "description": "782 free online tools for PDF, image, video, audio, text and code. They run in your browser: no upload, no account, no paywall."
+    },
+    {
       "slug_hint": "toolsmaya",
       "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
@@ -99,6 +170,118 @@
       "reason": "recent repo: https://github.com/paresh101p-jpg/ToolsMaya",
       "source_url": "https://github.com/paresh101p-jpg/ToolsMaya",
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
+    },
+    {
+      "slug_hint": "brasil-ferramentas",
+      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
+      "tags": [
+        "css-generators",
+        "data-validation",
+        "developer-tools",
+        "privacy-first",
+        "react",
+        "typescript",
+        "utilities",
+        "vite"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
+    },
+    {
+      "slug_hint": "bitsflow",
+      "name": "siddiqui-saifullah/bitsflow",
+      "tags": [
+        "bitsflow",
+        "developer-tools",
+        "free-tools-of-development",
+        "free-tools-online",
+        "image-tools",
+        "online-tools",
+        "pdf-tools",
+        "productivity-tools",
+        "web-utilities"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/siddiqui-saifullah/bitsflow",
+      "source_url": "https://github.com/siddiqui-saifullah/bitsflow",
+      "description": "Free online tools for PDF, images, developers and everyday tasks."
+    },
+    {
+      "slug_hint": "naab-tools",
+      "name": "NaaBTech/naab-tools",
+      "tags": [
+        "aes-256",
+        "agpl-3",
+        "chmod",
+        "client-side",
+        "cron",
+        "cryptography",
+        "developer-tools",
+        "devtools",
+        "json",
+        "jwt",
+        "naab-tech",
+        "naabtech",
+        "nettools",
+        "privacy-first",
+        "pwa",
+        "regex",
+        "sectools",
+        "security-tools",
+        "vanilla-javascript",
+        "zero-dependencies"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
+      "source_url": "https://github.com/NaaBTech/naab-tools",
+      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
+    },
+    {
+      "slug_hint": "toolverse",
+      "name": "Surya-1301/Toolverse",
+      "tags": [
+        "android",
+        "converter",
+        "developer-tools",
+        "file-sharing",
+        "formatter",
+        "image-tools",
+        "open-source",
+        "pdf-tools",
+        "url-shortener",
+        "utility-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
+      "source_url": "https://github.com/Surya-1301/Toolverse",
+      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
+    },
+    {
+      "slug_hint": "formatly-toolkit",
+      "name": "vietkhoi96/formatly-toolkit",
+      "tags": [
+        "bookmarklet",
+        "developer-tools",
+        "ffmpeg-wasm",
+        "file-converter",
+        "free-tools",
+        "mmo-tools",
+        "multilingual",
+        "ocr",
+        "online-tools",
+        "pdf-tools",
+        "privacy",
+        "utilities",
+        "video-compressor",
+        "video-editor",
+        "video-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/vietkhoi96/formatly-toolkit",
+      "source_url": "https://github.com/vietkhoi96/formatly-toolkit",
+      "description": "94+ free browser-local online tools & MMO toolkit in 24 languages: local video trim/compress/9:16/GIF, 2FA Live, Cookie/Proxy formatters, PDF & OCR — zero signup."
     },
     {
       "slug_hint": "exponentiallydigital",
@@ -128,166 +311,7 @@
       "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
       "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
       "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
-    },
-    {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
-        "react",
-        "typescript",
-        "utilities",
-        "vite"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
-      "tags": [
-        "calculators",
-        "converters",
-        "developer-tools",
-        "free-tools",
-        "image-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "text-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
-    },
-    {
-      "slug_hint": "toolstack",
-      "name": "onblog/toolstack",
-      "tags": [
-        "astro",
-        "base64",
-        "cloudflare-workers",
-        "developer-tools",
-        "json-formatter",
-        "local-first",
-        "online-tools",
-        "privacy",
-        "toolbox",
-        "toolstack"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/onblog/toolstack",
-      "source_url": "https://github.com/onblog/toolstack",
-      "description": "Free bilingual online toolbox with 111 browser-side tools — JSON, encoding, text, images, PDF and everyday calculators. 工具栈：111 个在浏览器本地运行的双语在线工具。"
-    },
-    {
-      "slug_hint": "toolfrnd",
-      "name": "Asadilyas1/toolfrnd",
-      "tags": [
-        "browser-tools",
-        "calculators",
-        "developer-tools",
-        "free-tools-for-small-business",
-        "free-tools-online",
-        "jamstack",
-        "no-signup",
-        "online-tools",
-        "open-source-tools",
-        "privacy-first",
-        "seo-tools",
-        "static-site",
-        "unit-converter",
-        "vanilla-javascript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Asadilyas1/toolfrnd",
-      "source_url": "https://github.com/Asadilyas1/toolfrnd",
-      "description": "47+ free browser-based online tools. No signup, no tracking, no uploads. Calculators, converters, developer utilities. Vanilla HTML/JS. MIT licensed."
-    },
-    {
-      "slug_hint": "anyconverter",
-      "name": "asammad48/AnyConverter",
-      "tags": [
-        "browser-tools",
-        "calculators",
-        "developer-tools",
-        "javascript",
-        "online-tools",
-        "pdf-tools",
-        "privacy",
-        "static-site"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/asammad48/AnyConverter",
-      "source_url": "https://github.com/asammad48/AnyConverter",
-      "description": "128+ free, private, client-side online tools: developer utilities, PDF editor, financial calculators, and converters in EN, ES, and DA."
-    },
-    {
-      "slug_hint": "tipsround-com-tools",
-      "name": "tipsround/tipsround.com-tools",
-      "tags": [
-        "bengali-ocr",
-        "converter",
-        "developer-tools",
-        "image-tools",
-        "image-tools-free",
-        "online-tools",
-        "pdf-tools-merge-pdf-compress-pdf-ocr-privacy-first",
-        "qr-code",
-        "qr-code-generator",
-        "text-tools-online",
-        "tipsround",
-        "website"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/tipsround/tipsround.com-tools",
-      "source_url": "https://github.com/tipsround/tipsround.com-tools",
-      "description": "52+ Free Browser-Based Online Utility Tools (Bengali & English OCR, PDF, Image & Developer Tools) by TipsRound.Com"
-    },
-    {
-      "slug_hint": "toolverse",
-      "name": "Surya-1301/Toolverse",
-      "tags": [
-        "android",
-        "converter",
-        "developer-tools",
-        "file-sharing",
-        "formatter",
-        "image-tools",
-        "open-source",
-        "pdf-tools",
-        "url-shortener",
-        "utility-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
-      "source_url": "https://github.com/Surya-1301/Toolverse",
-      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
-    },
-    {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
-      "tags": [
-        "base64",
-        "cron",
-        "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
     }
   ],
-  "report": "reports/tool-scan-20261221.md"
+  "report": "reports/tool-scan-20261222.md"
 }
