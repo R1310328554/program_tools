@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-23T05:48:40+08:00",
+  "scanned_at": "2026-12-24T05:48:37+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,119 +77,6 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "toolverse",
-      "name": "Surya-1301/Toolverse",
-      "tags": [
-        "android",
-        "converter",
-        "developer-tools",
-        "file-sharing",
-        "formatter",
-        "image-tools",
-        "open-source",
-        "pdf-tools",
-        "url-shortener",
-        "utility-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
-      "source_url": "https://github.com/Surya-1301/Toolverse",
-      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
-    },
-    {
-      "slug_hint": "smallwebapps",
-      "name": "LucasHenriqueDiniz/smallwebapps",
-      "tags": [
-        "astro",
-        "browser",
-        "developer-tools",
-        "free",
-        "images",
-        "javascript",
-        "offline",
-        "online",
-        "optimizer",
-        "pdf",
-        "privacy",
-        "privacy-first",
-        "privacy-focused",
-        "react",
-        "tools",
-        "utilities",
-        "web-app",
-        "youtube"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/LucasHenriqueDiniz/smallwebapps",
-      "source_url": "https://github.com/LucasHenriqueDiniz/smallwebapps",
-      "description": "Free, fast, private browser-based tools"
-    },
-    {
-      "slug_hint": "unfck",
-      "name": "shubhamjh15/unfck",
-      "tags": [
-        "browser-tools",
-        "client-side",
-        "developer-tools",
-        "ffmpeg-wasm",
-        "free-tools",
-        "heic-to-jpg",
-        "image-compression",
-        "image-converter",
-        "nextjs",
-        "no-upload",
-        "online-tools",
-        "open-source",
-        "pdf-editor",
-        "pdf-tools",
-        "privacy",
-        "static-site",
-        "video-compressor",
-        "webassembly"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/shubhamjh15/unfck",
-      "source_url": "https://github.com/shubhamjh15/unfck",
-      "description": "782 free online tools for PDF, image, video, audio, text and code. They run in your browser: no upload, no account, no paywall."
-    },
-    {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
-        "react",
-        "typescript",
-        "utilities",
-        "vite"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
-      "slug_hint": "bitsflow",
-      "name": "siddiqui-saifullah/bitsflow",
-      "tags": [
-        "bitsflow",
-        "developer-tools",
-        "free-tools-of-development",
-        "free-tools-online",
-        "image-tools",
-        "online-tools",
-        "pdf-tools",
-        "productivity-tools",
-        "web-utilities"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/siddiqui-saifullah/bitsflow",
-      "source_url": "https://github.com/siddiqui-saifullah/bitsflow",
-      "description": "Free online tools for PDF, images, developers and everyday tasks."
-    },
-    {
       "slug_hint": "toolsmaya",
       "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
@@ -214,79 +101,124 @@
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
     },
     {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
+      "slug_hint": "brasil-ferramentas",
+      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
       "tags": [
+        "css-generators",
+        "data-validation",
         "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
         "privacy-first",
         "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
-    },
-    {
-      "slug_hint": "awesome-free-online-tools",
-      "name": "abdessamadbettal/awesome-free-online-tools",
-      "tags": [
-        "awesome",
-        "awesome-freebies",
-        "awesome-list",
-        "creative-tools",
-        "creativity",
-        "design",
-        "design-tools",
-        "developer-tools",
-        "free",
-        "free-software",
-        "online-free-tools",
-        "productivity",
-        "productivity-tools",
+        "typescript",
         "utilities",
-        "utility",
-        "websites"
+        "vite"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/abdessamadbettal/awesome-free-online-tools",
-      "source_url": "https://github.com/abdessamadbettal/awesome-free-online-tools",
-      "description": "A curated list of free, browser-based tools for developers, designers, and everyone else — no sign-up, no install."
+      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
-      "slug_hint": "zestbench",
-      "name": "ahmed-ashar/ZestBench",
+      "slug_hint": "toolstack",
+      "name": "onblog/toolstack",
       "tags": [
-        "browser-tools",
-        "code-visualizer",
-        "css-generator",
-        "css-generators",
+        "astro",
+        "base64",
+        "cloudflare-workers",
         "developer-tools",
-        "image-tools",
-        "nextjs",
-        "online-compiler",
-        "pdf-tools",
-        "sql-editor",
-        "tailwindcss",
-        "typescript"
+        "json-formatter",
+        "local-first",
+        "online-tools",
+        "privacy",
+        "toolbox",
+        "toolstack"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/ahmed-ashar/ZestBench",
-      "source_url": "https://github.com/ahmed-ashar/ZestBench",
-      "description": "57 free browser-native tools & 18 online compilers with a step-by-step Code Visualizer, CSS generators, JSON/JWT/Regex dev tools, PDF utilities, and private image editors."
+      "reason": "recent repo: https://github.com/onblog/toolstack",
+      "source_url": "https://github.com/onblog/toolstack",
+      "description": "Free bilingual online toolbox with 111 browser-side tools — JSON, encoding, text, images, PDF and everyday calculators. 工具栈：111 个在浏览器本地运行的双语在线工具。"
+    },
+    {
+      "slug_hint": "online-tools",
+      "name": "itisuniqueofficial-gh/online-tools",
+      "tags": [
+        "cloudflare-pages",
+        "decoder",
+        "developer-tools",
+        "encoder",
+        "encryption-tools",
+        "hash-generator",
+        "javascript",
+        "nodejs",
+        "online-tools",
+        "open-source",
+        "seo-tools",
+        "static-site",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/itisuniqueofficial-gh/online-tools",
+      "source_url": "https://github.com/itisuniqueofficial-gh/online-tools",
+      "description": "Free online web utilities for hashing, encoding, decoding, encryption, conversion, and developer productivity."
+    },
+    {
+      "slug_hint": "toolverse",
+      "name": "Surya-1301/Toolverse",
+      "tags": [
+        "android",
+        "converter",
+        "developer-tools",
+        "file-sharing",
+        "formatter",
+        "image-tools",
+        "open-source",
+        "pdf-tools",
+        "url-shortener",
+        "utility-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
+      "source_url": "https://github.com/Surya-1301/Toolverse",
+      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
+    },
+    {
+      "slug_hint": "bitsflow",
+      "name": "siddiqui-saifullah/bitsflow",
+      "tags": [
+        "bitsflow",
+        "developer-tools",
+        "free-tools-of-development",
+        "free-tools-online",
+        "image-tools",
+        "online-tools",
+        "pdf-tools",
+        "productivity-tools",
+        "web-utilities"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/siddiqui-saifullah/bitsflow",
+      "source_url": "https://github.com/siddiqui-saifullah/bitsflow",
+      "description": "Free online tools for PDF, images, developers and everyday tasks."
+    },
+    {
+      "slug_hint": "devtinytools",
+      "name": "xushoulin/DevTinyTools",
+      "tags": [
+        "converter",
+        "developer-tools",
+        "formatter",
+        "javascript",
+        "json",
+        "json-tools",
+        "nextjs",
+        "typescript",
+        "validator",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
+      "source_url": "https://github.com/xushoulin/DevTinyTools",
+      "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
     },
     {
       "slug_hint": "exponentiallydigital",
@@ -316,7 +248,56 @@
       "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
       "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
       "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
+    },
+    {
+      "slug_hint": "link-inspector",
+      "name": "diegosalasmartinez/link-inspector",
+      "tags": [
+        "astro",
+        "cloudflare-workers",
+        "developer-tools",
+        "link-debugger",
+        "open-graph",
+        "query-parameters",
+        "seo-preview",
+        "tailwindcss",
+        "url-decoder",
+        "url-encoder",
+        "utm-analyzer",
+        "web-tool"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/diegosalasmartinez/link-inspector",
+      "source_url": "https://github.com/diegosalasmartinez/link-inspector",
+      "description": "Free online tool to decode URLs, extract query parameters, and preview SEO metadata. Built with Astro + Cloudflare Workers."
+    },
+    {
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
+      "tags": [
+        "developer-tools",
+        "json",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
+        "online-tools",
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     }
   ],
-  "report": "reports/tool-scan-20261223.md"
+  "report": "reports/tool-scan-20261224.md"
 }
