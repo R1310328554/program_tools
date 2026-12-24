@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-24T05:48:37+08:00",
+  "scanned_at": "2026-12-25T05:49:00+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -119,6 +119,20 @@
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
+      "slug_hint": "angular-json-editor",
+      "name": "Soliman-Shahin/Angular-Json-Editor",
+      "tags": [
+        "angular",
+        "developer-tools",
+        "json-editor",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/Soliman-Shahin/Angular-Json-Editor",
+      "source_url": "https://github.com/Soliman-Shahin/Angular-Json-Editor",
+      "description": "Online JSON editor built with Angular, with export tools"
+    },
+    {
       "slug_hint": "toolstack",
       "name": "onblog/toolstack",
       "tags": [
@@ -137,6 +151,104 @@
       "reason": "recent repo: https://github.com/onblog/toolstack",
       "source_url": "https://github.com/onblog/toolstack",
       "description": "Free bilingual online toolbox with 111 browser-side tools — JSON, encoding, text, images, PDF and everyday calculators. 工具栈：111 个在浏览器本地运行的双语在线工具。"
+    },
+    {
+      "slug_hint": "smallwebapps",
+      "name": "LucasHenriqueDiniz/smallwebapps",
+      "tags": [
+        "astro",
+        "browser",
+        "developer-tools",
+        "free",
+        "images",
+        "javascript",
+        "offline",
+        "online",
+        "optimizer",
+        "pdf",
+        "privacy",
+        "privacy-first",
+        "privacy-focused",
+        "react",
+        "tools",
+        "utilities",
+        "web-app",
+        "youtube"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/LucasHenriqueDiniz/smallwebapps",
+      "source_url": "https://github.com/LucasHenriqueDiniz/smallwebapps",
+      "description": "Free, fast, private browser-based tools"
+    },
+    {
+      "slug_hint": "exponentiallydigital",
+      "name": "ExponentiallyDigital/ExponentiallyDigital",
+      "tags": [
+        "agile",
+        "android",
+        "consulting",
+        "data-analysis",
+        "delivery",
+        "developer-tools",
+        "devops",
+        "financial-services",
+        "go",
+        "golang",
+        "infrstructure",
+        "jira",
+        "leadership",
+        "lua",
+        "powershell",
+        "powershell-script",
+        "release-management",
+        "scrum",
+        "world-of-warcraft-addon"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
+    },
+    {
+      "slug_hint": "awesome-online-tools",
+      "name": "shyshyshyyyy/awesome-online-tools",
+      "tags": [
+        "awesome",
+        "developer-tools",
+        "devtools",
+        "online-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/shyshyshyyyy/awesome-online-tools",
+      "source_url": "https://github.com/shyshyshyyyy/awesome-online-tools",
+      "description": "一份精选的「浏览器本地运行」免费在线工具清单 —— JSON 格式化、正则测试、Base64、JWT、时间戳、Cron、子网计算…… 全部在浏览器本地处理，数据不上传服务器，免注册、点开即用。"
+    },
+    {
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
+      "tags": [
+        "developer-tools",
+        "json",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
+        "online-tools",
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     },
     {
       "slug_hint": "online-tools",
@@ -180,124 +292,7 @@
       "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
       "source_url": "https://github.com/Surya-1301/Toolverse",
       "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
-    },
-    {
-      "slug_hint": "bitsflow",
-      "name": "siddiqui-saifullah/bitsflow",
-      "tags": [
-        "bitsflow",
-        "developer-tools",
-        "free-tools-of-development",
-        "free-tools-online",
-        "image-tools",
-        "online-tools",
-        "pdf-tools",
-        "productivity-tools",
-        "web-utilities"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/siddiqui-saifullah/bitsflow",
-      "source_url": "https://github.com/siddiqui-saifullah/bitsflow",
-      "description": "Free online tools for PDF, images, developers and everyday tasks."
-    },
-    {
-      "slug_hint": "devtinytools",
-      "name": "xushoulin/DevTinyTools",
-      "tags": [
-        "converter",
-        "developer-tools",
-        "formatter",
-        "javascript",
-        "json",
-        "json-tools",
-        "nextjs",
-        "typescript",
-        "validator",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/xushoulin/DevTinyTools",
-      "source_url": "https://github.com/xushoulin/DevTinyTools",
-      "description": "Free online JSON tools that run in your browser. Format, validate, minify, convert and compare JSON."
-    },
-    {
-      "slug_hint": "exponentiallydigital",
-      "name": "ExponentiallyDigital/ExponentiallyDigital",
-      "tags": [
-        "agile",
-        "android",
-        "consulting",
-        "data-analysis",
-        "delivery",
-        "developer-tools",
-        "devops",
-        "financial-services",
-        "go",
-        "golang",
-        "infrstructure",
-        "jira",
-        "leadership",
-        "lua",
-        "powershell",
-        "powershell-script",
-        "release-management",
-        "scrum",
-        "world-of-warcraft-addon"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
-      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
-      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
-    },
-    {
-      "slug_hint": "link-inspector",
-      "name": "diegosalasmartinez/link-inspector",
-      "tags": [
-        "astro",
-        "cloudflare-workers",
-        "developer-tools",
-        "link-debugger",
-        "open-graph",
-        "query-parameters",
-        "seo-preview",
-        "tailwindcss",
-        "url-decoder",
-        "url-encoder",
-        "utm-analyzer",
-        "web-tool"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/diegosalasmartinez/link-inspector",
-      "source_url": "https://github.com/diegosalasmartinez/link-inspector",
-      "description": "Free online tool to decode URLs, extract query parameters, and preview SEO metadata. Built with Astro + Cloudflare Workers."
-    },
-    {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
-      "tags": [
-        "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
-        "markdown",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     }
   ],
-  "report": "reports/tool-scan-20261224.md"
+  "report": "reports/tool-scan-20261225.md"
 }
