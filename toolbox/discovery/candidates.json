@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29T08:50:57+08:00",
+  "scanned_at": "2026-12-30T06:33:57+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,54 +77,6 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "nextstian",
-      "name": "caspianchan31/nextStian",
-      "tags": [
-        "ai-agents",
-        "ai-documentation",
-        "claude-code",
-        "cursor",
-        "developer-tools",
-        "documentation",
-        "fumadocs",
-        "knowledge-base",
-        "liquid-glass",
-        "llms-txt",
-        "markdown",
-        "mcp",
-        "mcp-server",
-        "mdx",
-        "model-context-protocol",
-        "nextjs",
-        "open-source",
-        "self-hosted",
-        "typescript",
-        "wiki"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/caspianchan31/nextStian",
-      "source_url": "https://github.com/caspianchan31/nextStian",
-      "description": "AI-native open-source documentation platform & knowledge base built on Fumadocs and Next.js. Full read/write Streamable HTTP MCP server (16 scoped tools), section-level optimistic locking, /llms.txt content negotiation, online MDX editor with revision rollback, and Apple Liquid Glass UI."
-    },
-    {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
-      "tags": [
-        "base64",
-        "cron",
-        "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
-    },
-    {
       "slug_hint": "toolsmaya",
       "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
@@ -149,6 +101,29 @@
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
     },
     {
+      "slug_hint": "convertlinx",
+      "name": "ashfaqazad/convertlinx",
+      "tags": [
+        "developer-tools",
+        "file-converter",
+        "free-tools",
+        "image-converter",
+        "image-tools",
+        "nextjs",
+        "online-tools",
+        "pdf-tools",
+        "qr-code-generator",
+        "reactjs",
+        "tailwindcss",
+        "utility-tools",
+        "web-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
+      "source_url": "https://github.com/ashfaqazad/convertlinx",
+      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
+    },
+    {
       "slug_hint": "brasil-ferramentas",
       "name": "alessandrooliveirape-prog/Brasil-ferramentas",
       "tags": [
@@ -165,28 +140,6 @@
       "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
       "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
       "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
-      "slug_hint": "ai-spend-agent",
-      "name": "futurastudio/ai-spend-agent",
-      "tags": [
-        "ai-spend",
-        "anthropic",
-        "claude-code",
-        "cli",
-        "codex",
-        "developer-tools",
-        "finops",
-        "local-first",
-        "mcp",
-        "openai",
-        "tilden",
-        "usage-tracking"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/futurastudio/ai-spend-agent",
-      "source_url": "https://github.com/futurastudio/ai-spend-agent",
-      "description": "aibill is the free command-line tool from Tilden, the AI spend tool. It isn’t AiBill (aibill.online) or techdevfun/aibill. Open source. Inspect Claude Code and Codex usage locally. Use it standalone or connect it to your Workspace to share supported activity for your team’s spending review."
     },
     {
       "slug_hint": "unfck",
@@ -217,103 +170,140 @@
       "description": "782 free online tools for PDF, image, video, audio, text and code. They run in your browser: no upload, no account, no paywall."
     },
     {
-      "slug_hint": "naab-tools",
-      "name": "NaaBTech/naab-tools",
+      "slug_hint": "online-json-formatter",
+      "name": "mariabk003-MS/online-json-formatter",
       "tags": [
-        "aes-256",
-        "agpl-3",
-        "chmod",
-        "client-side",
-        "cron",
-        "cryptography",
         "developer-tools",
-        "devtools",
         "json",
-        "jwt",
-        "naab-tech",
-        "naabtech",
-        "nettools",
-        "privacy-first",
-        "pwa",
-        "regex",
-        "sectools",
-        "security-tools",
-        "vanilla-javascript",
-        "zero-dependencies"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
-      "source_url": "https://github.com/NaaBTech/naab-tools",
-      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
-    },
-    {
-      "slug_hint": "pdf-crow",
-      "name": "justinschmitz97/pdf-crow",
-      "tags": [
-        "cli",
-        "desktop-app",
-        "developer-tools",
-        "egui",
-        "keyboard-driven",
-        "latex",
-        "linux",
-        "macos",
-        "mcp-server",
-        "pdf",
-        "pdf-annotation",
-        "pdf-forms",
-        "pdf-reader",
-        "pdf-viewer",
-        "pdfium",
-        "privacy",
-        "rust",
-        "synctex",
-        "typst",
-        "windows"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/justinschmitz97/pdf-crow",
-      "source_url": "https://github.com/justinschmitz97/pdf-crow",
-      "description": "Fast, keyboard-first PDF reader for developers, on Windows, Linux and macOS. Read, search, fill forms and mark up pages, with live reload for LaTeX and Typst. Native Rust app with a command line tool; never goes online by itself."
-    },
-    {
-      "slug_hint": "tooltude-official",
-      "name": "adakr0786-lang/tooltude-official",
-      "tags": [
-        "audio-tools",
-        "audio-tools-online",
-        "developer-tools",
-        "free-online-tools",
-        "image-compressor",
-        "image-tools",
+        "json-compare",
+        "json-formatter",
+        "json-repair",
+        "json-to-csv",
+        "json-to-excel",
+        "json-validator",
+        "json-viewer",
+        "markdown",
         "online-tools",
-        "productivity-tools",
-        "tooltude",
-        "video-tools",
-        "video-tools-online",
-        "web-tools"
+        "privacy-first",
+        "react",
+        "toml",
+        "vite",
+        "yaml",
+        "zod"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/adakr0786-lang/tooltude-official",
-      "source_url": "https://github.com/adakr0786-lang/tooltude-official",
-      "description": "Tooltude – Free online PDF, image, audio, video and developer tools. No login required."
+      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
+      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
+      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
     },
     {
-      "slug_hint": "pixel-cetvel",
-      "name": "EnginArslan49/pixel-cetvel",
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
       "tags": [
-        "design-tools",
+        "base64",
+        "cron",
         "developer-tools",
-        "gelistirici-araclari",
-        "mockup-tools",
-        "pixel-measurement",
-        "tasarim-araci"
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/EnginArslan49/pixel-cetvel",
-      "source_url": "https://github.com/EnginArslan49/pixel-cetvel",
-      "description": "Tarayıcıda çalışan ücretsiz Türkçe, İngilizce, Fransızca ve ispanyolca dil destekli ekran tasarımı ve piksel ölçme aracı. Wireframe çizin, mesafe ölçün, katmanları yönetin, PNG/TXT/JSON olarak indirin. Free online pixel ruler and screen layout mockup tool. Verileriniz sunucu ve veri tabanlarında işlenmez."
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+    },
+    {
+      "slug_hint": "toolstack",
+      "name": "onblog/toolstack",
+      "tags": [
+        "astro",
+        "base64",
+        "cloudflare-workers",
+        "developer-tools",
+        "json-formatter",
+        "local-first",
+        "online-tools",
+        "privacy",
+        "toolbox",
+        "toolstack"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/onblog/toolstack",
+      "source_url": "https://github.com/onblog/toolstack",
+      "description": "Free bilingual online toolbox with 111 browser-side tools — JSON, encoding, text, images, PDF and everyday calculators. 工具栈：111 个在浏览器本地运行的双语在线工具。"
+    },
+    {
+      "slug_hint": "zestbench",
+      "name": "ahmed-ashar/ZestBench",
+      "tags": [
+        "browser-tools",
+        "code-visualizer",
+        "css-generator",
+        "css-generators",
+        "developer-tools",
+        "image-tools",
+        "nextjs",
+        "online-compiler",
+        "pdf-tools",
+        "sql-editor",
+        "tailwindcss",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ahmed-ashar/ZestBench",
+      "source_url": "https://github.com/ahmed-ashar/ZestBench",
+      "description": "57 free browser-native tools & 18 online compilers with a step-by-step Code Visualizer, CSS generators, JSON/JWT/Regex dev tools, PDF utilities, and private image editors."
+    },
+    {
+      "slug_hint": "exponentiallydigital",
+      "name": "ExponentiallyDigital/ExponentiallyDigital",
+      "tags": [
+        "agile",
+        "android",
+        "consulting",
+        "data-analysis",
+        "delivery",
+        "developer-tools",
+        "devops",
+        "financial-services",
+        "go",
+        "golang",
+        "infrstructure",
+        "jira",
+        "leadership",
+        "lua",
+        "powershell",
+        "powershell-script",
+        "release-management",
+        "scrum",
+        "world-of-warcraft-addon"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
+    },
+    {
+      "slug_hint": "tools360pro",
+      "name": "MuhammadShoaib67/tools360pro",
+      "tags": [
+        "calculators",
+        "converters",
+        "developer-tools",
+        "free-tools",
+        "image-tools",
+        "javascript",
+        "online-tools",
+        "pdf-tools",
+        "text-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
+      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
+      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
     }
   ],
-  "report": "reports/tool-scan-20261229.md"
+  "report": "reports/tool-scan-20261230.md"
 }
