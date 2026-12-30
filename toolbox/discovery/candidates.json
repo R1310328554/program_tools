@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30T06:33:57+08:00",
+  "scanned_at": "2026-12-31T06:39:36+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,6 +77,24 @@
   ],
   "github_pulse": [
     {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+    },
+    {
       "slug_hint": "toolsmaya",
       "name": "paresh101p-jpg/ToolsMaya",
       "tags": [
@@ -99,47 +117,6 @@
       "reason": "recent repo: https://github.com/paresh101p-jpg/ToolsMaya",
       "source_url": "https://github.com/paresh101p-jpg/ToolsMaya",
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
-    },
-    {
-      "slug_hint": "convertlinx",
-      "name": "ashfaqazad/convertlinx",
-      "tags": [
-        "developer-tools",
-        "file-converter",
-        "free-tools",
-        "image-converter",
-        "image-tools",
-        "nextjs",
-        "online-tools",
-        "pdf-tools",
-        "qr-code-generator",
-        "reactjs",
-        "tailwindcss",
-        "utility-tools",
-        "web-tools"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ashfaqazad/convertlinx",
-      "source_url": "https://github.com/ashfaqazad/convertlinx",
-      "description": "Free online tools for converting, editing, and working with files — simple, fast, and easy to use."
-    },
-    {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
-        "react",
-        "typescript",
-        "utilities",
-        "vite"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
     },
     {
       "slug_hint": "unfck",
@@ -170,49 +147,114 @@
       "description": "782 free online tools for PDF, image, video, audio, text and code. They run in your browser: no upload, no account, no paywall."
     },
     {
-      "slug_hint": "online-json-formatter",
-      "name": "mariabk003-MS/online-json-formatter",
+      "slug_hint": "nextstian",
+      "name": "caspianchan31/nextStian",
       "tags": [
+        "ai-agents",
+        "ai-documentation",
+        "claude-code",
+        "cursor",
         "developer-tools",
-        "json",
-        "json-compare",
-        "json-formatter",
-        "json-repair",
-        "json-to-csv",
-        "json-to-excel",
-        "json-validator",
-        "json-viewer",
+        "documentation",
+        "fumadocs",
+        "knowledge-base",
+        "liquid-glass",
+        "llms-txt",
         "markdown",
-        "online-tools",
-        "privacy-first",
-        "react",
-        "toml",
-        "vite",
-        "yaml",
-        "zod"
+        "mcp",
+        "mcp-server",
+        "mdx",
+        "model-context-protocol",
+        "nextjs",
+        "open-source",
+        "self-hosted",
+        "typescript",
+        "wiki"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/mariabk003-MS/online-json-formatter",
-      "source_url": "https://github.com/mariabk003-MS/online-json-formatter",
-      "description": "50+ free JSON tools that run in your browser: formatter, validator, repair, editor, compare, JSON to Excel/CSV/YAML/TOML/SQL, TypeScript and Zod. No uploads, no sign-up."
+      "reason": "recent repo: https://github.com/caspianchan31/nextStian",
+      "source_url": "https://github.com/caspianchan31/nextStian",
+      "description": "AI-native open-source documentation platform & knowledge base built on Fumadocs and Next.js. Full read/write Streamable HTTP MCP server (16 scoped tools), section-level optimistic locking, /llms.txt content negotiation, online MDX editor with revision rollback, and Apple Liquid Glass UI."
     },
     {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
+      "slug_hint": "brasil-ferramentas",
+      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
       "tags": [
-        "base64",
-        "cron",
+        "css-generators",
+        "data-validation",
         "developer-tools",
-        "json-formatter",
-        "jwt",
-        "online-tools",
-        "regex",
-        "typescript"
+        "privacy-first",
+        "react",
+        "typescript",
+        "utilities",
+        "vite"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
+    },
+    {
+      "slug_hint": "eazypi",
+      "name": "eazypi-official/eazypi",
+      "tags": [
+        "browser-tools",
+        "client-side",
+        "developer-tools",
+        "image-compressor",
+        "image-tools",
+        "offline-first",
+        "pdf-tools",
+        "privacy-first",
+        "web-utilities"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/eazypi-official/eazypi",
+      "source_url": "https://github.com/eazypi-official/eazypi",
+      "description": "EazyPi (eazypi.online) — 39 free, privacy-first browser tools for PDFs, images, text, and developer utilities. Zero file uploads, verified via DevTools."
+    },
+    {
+      "slug_hint": "webhdc-online",
+      "name": "tux-dot-fan/webhdc-online",
+      "tags": [
+        "browser-tool",
+        "developer-tools",
+        "hap",
+        "harmonyos",
+        "harmonyos-next",
+        "hdc",
+        "openharmony",
+        "screen-mirroring",
+        "webusb",
+        "webview-devtools",
+        "xterm"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/tux-dot-fan/webhdc-online",
+      "source_url": "https://github.com/tux-dot-fan/webhdc-online",
+      "description": "WebHDC — browser-based HarmonyOS / OpenHarmony debug tool: HDC over WebUSB, terminal, files, HAP install, screen mirroring, WebView DevTools, AI assistant. No hdc/DevEco install; open https://webhdc.com in Chrome/Edge."
+    },
+    {
+      "slug_hint": "halitsever-github-io",
+      "name": "halitsever/halitsever.github.io",
+      "tags": [
+        "claude-code",
+        "developer-portfolio",
+        "developer-tools",
+        "free-tools",
+        "github-pages",
+        "llms-txt",
+        "nodejs",
+        "online-tools",
+        "open-source",
+        "open-source-projects",
+        "portfolio",
+        "sitemap"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/halitsever/halitsever.github.io",
+      "source_url": "https://github.com/halitsever/halitsever.github.io",
+      "description": "Open source projects by Halit Sever: free online converters, developer tools, Claude Code tools, Mac apps and Node.js libraries at projects.halit.org."
     },
     {
       "slug_hint": "toolstack",
@@ -235,57 +277,6 @@
       "description": "Free bilingual online toolbox with 111 browser-side tools — JSON, encoding, text, images, PDF and everyday calculators. 工具栈：111 个在浏览器本地运行的双语在线工具。"
     },
     {
-      "slug_hint": "zestbench",
-      "name": "ahmed-ashar/ZestBench",
-      "tags": [
-        "browser-tools",
-        "code-visualizer",
-        "css-generator",
-        "css-generators",
-        "developer-tools",
-        "image-tools",
-        "nextjs",
-        "online-compiler",
-        "pdf-tools",
-        "sql-editor",
-        "tailwindcss",
-        "typescript"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ahmed-ashar/ZestBench",
-      "source_url": "https://github.com/ahmed-ashar/ZestBench",
-      "description": "57 free browser-native tools & 18 online compilers with a step-by-step Code Visualizer, CSS generators, JSON/JWT/Regex dev tools, PDF utilities, and private image editors."
-    },
-    {
-      "slug_hint": "exponentiallydigital",
-      "name": "ExponentiallyDigital/ExponentiallyDigital",
-      "tags": [
-        "agile",
-        "android",
-        "consulting",
-        "data-analysis",
-        "delivery",
-        "developer-tools",
-        "devops",
-        "financial-services",
-        "go",
-        "golang",
-        "infrstructure",
-        "jira",
-        "leadership",
-        "lua",
-        "powershell",
-        "powershell-script",
-        "release-management",
-        "scrum",
-        "world-of-warcraft-addon"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
-      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
-      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
-    },
-    {
       "slug_hint": "tools360pro",
       "name": "MuhammadShoaib67/tools360pro",
       "tags": [
@@ -305,5 +296,5 @@
       "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
     }
   ],
-  "report": "reports/tool-scan-20261230.md"
+  "report": "reports/tool-scan-20261231.md"
 }
