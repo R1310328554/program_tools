@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-31T06:39:36+08:00",
+  "scanned_at": "2027-01-01T06:27:46+08:00",
   "installed_count": 95,
   "gaps": [
     {
@@ -77,22 +77,34 @@
   ],
   "github_pulse": [
     {
-      "slug_hint": "dev-tools",
-      "name": "yqh-core/dev-tools",
+      "slug_hint": "naab-tools",
+      "name": "NaaBTech/naab-tools",
       "tags": [
-        "base64",
+        "aes-256",
+        "agpl-3",
+        "chmod",
+        "client-side",
         "cron",
+        "cryptography",
         "developer-tools",
-        "json-formatter",
+        "devtools",
+        "json",
         "jwt",
-        "online-tools",
+        "naab-tech",
+        "naabtech",
+        "nettools",
+        "privacy-first",
+        "pwa",
         "regex",
-        "typescript"
+        "sectools",
+        "security-tools",
+        "vanilla-javascript",
+        "zero-dependencies"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
-      "source_url": "https://github.com/yqh-core/dev-tools",
-      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
+      "reason": "recent repo: https://github.com/NaaBTech/naab-tools",
+      "source_url": "https://github.com/NaaBTech/naab-tools",
+      "description": "NaaB Tools — Free online developer and security tools. All client-side, fast, and privacy-friendly."
     },
     {
       "slug_hint": "toolsmaya",
@@ -117,6 +129,24 @@
       "reason": "recent repo: https://github.com/paresh101p-jpg/ToolsMaya",
       "source_url": "https://github.com/paresh101p-jpg/ToolsMaya",
       "description": "150+ Free Privacy-First Online Tools (PDF, Image, AI, Finance & Developer Utilities) that run 100% locally in your browser."
+    },
+    {
+      "slug_hint": "dev-tools",
+      "name": "yqh-core/dev-tools",
+      "tags": [
+        "base64",
+        "cron",
+        "developer-tools",
+        "json-formatter",
+        "jwt",
+        "online-tools",
+        "regex",
+        "typescript"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/yqh-core/dev-tools",
+      "source_url": "https://github.com/yqh-core/dev-tools",
+      "description": "CoderKit — 100+ free online developer tools for JSON, Base64, JWT, regex, cron, hashes and more. Runs in your browser with no sign-up. Open source, based on it-tools."
     },
     {
       "slug_hint": "unfck",
@@ -145,6 +175,58 @@
       "reason": "recent repo: https://github.com/shubhamjh15/unfck",
       "source_url": "https://github.com/shubhamjh15/unfck",
       "description": "782 free online tools for PDF, image, video, audio, text and code. They run in your browser: no upload, no account, no paywall."
+    },
+    {
+      "slug_hint": "brasil-ferramentas",
+      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
+      "tags": [
+        "css-generators",
+        "data-validation",
+        "developer-tools",
+        "privacy-first",
+        "react",
+        "typescript",
+        "utilities",
+        "vite"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
+      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
+    },
+    {
+      "slug_hint": "toolverse",
+      "name": "Surya-1301/Toolverse",
+      "tags": [
+        "android",
+        "converter",
+        "developer-tools",
+        "file-sharing",
+        "formatter",
+        "image-tools",
+        "open-source",
+        "pdf-tools",
+        "url-shortener",
+        "utility-tools"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/Surya-1301/Toolverse",
+      "source_url": "https://github.com/Surya-1301/Toolverse",
+      "description": "Free online utilities — 65 tools for developers, creators & everyday users: formatters, converters, generators, image tools, PDF tools & file sharing. No sign-up. Browser-first. Android app available."
+    },
+    {
+      "slug_hint": "arkoot-github-io",
+      "name": "Arkoot/arkoot.github.io",
+      "tags": [
+        "ai-generated",
+        "developer-tools",
+        "online-tools",
+        "utilities"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/Arkoot/arkoot.github.io",
+      "source_url": "https://github.com/Arkoot/arkoot.github.io",
+      "description": "Free online utils that an AI agent keeps inventing and building, a new one every few hours. Dev, QA, product and everyday tools that run in your browser."
     },
     {
       "slug_hint": "nextstian",
@@ -177,124 +259,54 @@
       "description": "AI-native open-source documentation platform & knowledge base built on Fumadocs and Next.js. Full read/write Streamable HTTP MCP server (16 scoped tools), section-level optimistic locking, /llms.txt content negotiation, online MDX editor with revision rollback, and Apple Liquid Glass UI."
     },
     {
-      "slug_hint": "brasil-ferramentas",
-      "name": "alessandrooliveirape-prog/Brasil-ferramentas",
-      "tags": [
-        "css-generators",
-        "data-validation",
-        "developer-tools",
-        "privacy-first",
-        "react",
-        "typescript",
-        "utilities",
-        "vite"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "source_url": "https://github.com/alessandrooliveirape-prog/Brasil-ferramentas",
-      "description": "Free online tools and utilities built with TypeScript for practical everyday tasks."
-    },
-    {
-      "slug_hint": "eazypi",
-      "name": "eazypi-official/eazypi",
-      "tags": [
-        "browser-tools",
-        "client-side",
-        "developer-tools",
-        "image-compressor",
-        "image-tools",
-        "offline-first",
-        "pdf-tools",
-        "privacy-first",
-        "web-utilities"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/eazypi-official/eazypi",
-      "source_url": "https://github.com/eazypi-official/eazypi",
-      "description": "EazyPi (eazypi.online) — 39 free, privacy-first browser tools for PDFs, images, text, and developer utilities. Zero file uploads, verified via DevTools."
-    },
-    {
-      "slug_hint": "webhdc-online",
-      "name": "tux-dot-fan/webhdc-online",
-      "tags": [
-        "browser-tool",
-        "developer-tools",
-        "hap",
-        "harmonyos",
-        "harmonyos-next",
-        "hdc",
-        "openharmony",
-        "screen-mirroring",
-        "webusb",
-        "webview-devtools",
-        "xterm"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/tux-dot-fan/webhdc-online",
-      "source_url": "https://github.com/tux-dot-fan/webhdc-online",
-      "description": "WebHDC — browser-based HarmonyOS / OpenHarmony debug tool: HDC over WebUSB, terminal, files, HAP install, screen mirroring, WebView DevTools, AI assistant. No hdc/DevEco install; open https://webhdc.com in Chrome/Edge."
-    },
-    {
-      "slug_hint": "halitsever-github-io",
-      "name": "halitsever/halitsever.github.io",
-      "tags": [
-        "claude-code",
-        "developer-portfolio",
-        "developer-tools",
-        "free-tools",
-        "github-pages",
-        "llms-txt",
-        "nodejs",
-        "online-tools",
-        "open-source",
-        "open-source-projects",
-        "portfolio",
-        "sitemap"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/halitsever/halitsever.github.io",
-      "source_url": "https://github.com/halitsever/halitsever.github.io",
-      "description": "Open source projects by Halit Sever: free online converters, developer tools, Claude Code tools, Mac apps and Node.js libraries at projects.halit.org."
-    },
-    {
-      "slug_hint": "toolstack",
-      "name": "onblog/toolstack",
-      "tags": [
-        "astro",
-        "base64",
-        "cloudflare-workers",
-        "developer-tools",
-        "json-formatter",
-        "local-first",
-        "online-tools",
-        "privacy",
-        "toolbox",
-        "toolstack"
-      ],
-      "priority": "low",
-      "reason": "recent repo: https://github.com/onblog/toolstack",
-      "source_url": "https://github.com/onblog/toolstack",
-      "description": "Free bilingual online toolbox with 111 browser-side tools — JSON, encoding, text, images, PDF and everyday calculators. 工具栈：111 个在浏览器本地运行的双语在线工具。"
-    },
-    {
-      "slug_hint": "tools360pro",
-      "name": "MuhammadShoaib67/tools360pro",
+      "slug_hint": "uniquebengal-tools",
+      "name": "SujanPurkait/UniqueBengal-Tools",
       "tags": [
         "calculators",
-        "converters",
         "developer-tools",
         "free-tools",
         "image-tools",
         "javascript",
         "online-tools",
         "pdf-tools",
-        "text-tools"
+        "seo-tools",
+        "unique-bengal",
+        "web-tools"
       ],
       "priority": "low",
-      "reason": "recent repo: https://github.com/MuhammadShoaib67/tools360pro",
-      "source_url": "https://github.com/MuhammadShoaib67/tools360pro",
-      "description": "63 free online tools that run 100% in your browser — PDF, image, AI, text, converters, calculators, developer tools & generators. No sign-up, no uploads."
+      "reason": "recent repo: https://github.com/SujanPurkait/UniqueBengal-Tools",
+      "source_url": "https://github.com/SujanPurkait/UniqueBengal-Tools",
+      "description": "Free online tools by Unique Bengal — 100 image, PDF, text, developer, calculator & SEO tools with guides. No sign-up, fast & free."
+    },
+    {
+      "slug_hint": "exponentiallydigital",
+      "name": "ExponentiallyDigital/ExponentiallyDigital",
+      "tags": [
+        "agile",
+        "android",
+        "consulting",
+        "data-analysis",
+        "delivery",
+        "developer-tools",
+        "devops",
+        "financial-services",
+        "go",
+        "golang",
+        "infrstructure",
+        "jira",
+        "leadership",
+        "lua",
+        "powershell",
+        "powershell-script",
+        "release-management",
+        "scrum",
+        "world-of-warcraft-addon"
+      ],
+      "priority": "low",
+      "reason": "recent repo: https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "source_url": "https://github.com/ExponentiallyDigital/ExponentiallyDigital",
+      "description": "Three decades leading enterprise delivery across banking, government, and consulting. Built open-source Golang tools that cut sprint spillover from 70% to 19% at ANZ. Online since 1987, four domain names, two sites. After hours: tinkering with code, Windows kernel tuning, and colour-perception image sorting."
     }
   ],
-  "report": "reports/tool-scan-20261231.md"
+  "report": "reports/tool-scan-20270101.md"
 }
